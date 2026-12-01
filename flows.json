@@ -66,6 +66,25 @@
         }
     },
     {
+        "id": "b3f438a624ad47ee",
+        "type": "ui-theme",
+        "name": "Smawa",
+        "colors": {
+            "surface": "#008c95",
+            "primary": "#009688",
+            "bgPage": "#f1f5f9",
+            "groupBg": "#ffffff",
+            "groupOutline": "#d8e0e8"
+        },
+        "sizes": {
+            "density": "default",
+            "pagePadding": "12px",
+            "groupGap": "12px",
+            "groupBorderRadius": "4px",
+            "widgetGap": "12px"
+        }
+    },
+    {
         "id": "231d40ee86b8ef99",
         "type": "ui-page",
         "name": "Home",
@@ -347,23 +366,35 @@
         "tab": ""
     },
     {
-        "id": "b3f438a624ad47ee",
-        "type": "ui-theme",
-        "name": "Smawa",
-        "colors": {
-            "surface": "#008c95",
-            "primary": "#009688",
-            "bgPage": "#f1f5f9",
-            "groupBg": "#ffffff",
-            "groupOutline": "#d8e0e8"
-        },
-        "sizes": {
-            "density": "default",
-            "pagePadding": "12px",
-            "groupGap": "12px",
-            "groupBorderRadius": "4px",
-            "widgetGap": "12px"
-        }
+        "id": "9a4c616cb454de78",
+        "type": "mqtt-broker",
+        "name": "MQTT-Smawa",
+        "broker": "localhost",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
     },
     {
         "id": "74f2ba259c2e948b",
@@ -521,8 +552,8 @@
         "styleRounded": true,
         "styleGlow": false,
         "className": "",
-        "x": 290,
-        "y": 180,
+        "x": 610,
+        "y": 100,
         "wires": [
             []
         ]
@@ -1164,6 +1195,47 @@
         "y": 1220,
         "wires": [
             []
+        ]
+    },
+    {
+        "id": "7531f65bc4c0057d",
+        "type": "mqtt in",
+        "z": "68271b941d8c6e9c",
+        "name": "",
+        "topic": "temperature",
+        "qos": "2",
+        "datatype": "auto-detect",
+        "broker": "9a4c616cb454de78",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 190,
+        "y": 100,
+        "wires": [
+            [
+                "8757896f056388f8"
+            ]
+        ]
+    },
+    {
+        "id": "8757896f056388f8",
+        "type": "function",
+        "z": "68271b941d8c6e9c",
+        "name": "Parse Temperature func",
+        "func": "\nconst temperature = Number(msg.payload);\n\nif (!Number.isFinite(temperature)) {\n    return null;\n}\n\nmsg.payload = temperature;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 390,
+        "y": 100,
+        "wires": [
+            [
+                "8a9a8b788efb2138"
+            ]
         ]
     }
 ]
