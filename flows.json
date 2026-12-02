@@ -8,6 +8,63 @@
         "env": []
     },
     {
+        "id": "84ccf0f15dc7307f",
+        "type": "group",
+        "z": "68271b941d8c6e9c",
+        "name": "NC6",
+        "style": {
+            "label": true
+        },
+        "nodes": [
+            "02eadaf69b633c19",
+            "f72820abdcdc3f0e",
+            "508dca011d8bac73",
+            "6edebd2218aa9f8c"
+        ],
+        "x": 54,
+        "y": 459,
+        "w": 552,
+        "h": 182
+    },
+    {
+        "id": "8090e33168dd99a5",
+        "type": "group",
+        "z": "68271b941d8c6e9c",
+        "name": "CB1",
+        "style": {
+            "label": true
+        },
+        "nodes": [
+            "8a9a8b788efb2138",
+            "7531f65bc4c0057d",
+            "8757896f056388f8"
+        ],
+        "x": 34,
+        "y": 39,
+        "w": 612,
+        "h": 82
+    },
+    {
+        "id": "4864853a6cb983c1",
+        "type": "group",
+        "z": "68271b941d8c6e9c",
+        "name": "NC4",
+        "style": {
+            "label": true
+        },
+        "nodes": [
+            "5278065f32525ccf",
+            "3194a0e0e0d65bee",
+            "fe27c8e0cdfcf963",
+            "22715c85a3d51446",
+            "ae8259d3b9da32f5"
+        ],
+        "x": 34,
+        "y": 179,
+        "w": 652,
+        "h": 242
+    },
+    {
         "id": "253e6d2f122b87fc",
         "type": "ui-base",
         "name": "My Dashboard",
@@ -444,8 +501,8 @@
         "styleRounded": true,
         "styleGlow": false,
         "className": "",
-        "x": 110,
-        "y": 320,
+        "x": 150,
+        "y": 1000,
         "wires": [
             []
         ]
@@ -498,8 +555,8 @@
         "styleRounded": true,
         "styleGlow": false,
         "className": "",
-        "x": 110,
-        "y": 380,
+        "x": 230,
+        "y": 1060,
         "wires": [
             []
         ]
@@ -508,6 +565,7 @@
         "id": "8a9a8b788efb2138",
         "type": "ui-gauge",
         "z": "68271b941d8c6e9c",
+        "g": "8090e33168dd99a5",
         "name": "Temperature ",
         "group": "e2935a01174e093b",
         "order": 2,
@@ -553,7 +611,7 @@
         "styleGlow": false,
         "className": "",
         "x": 550,
-        "y": 240,
+        "y": 80,
         "wires": [
             []
         ]
@@ -589,8 +647,8 @@
         "enablePointerup": false,
         "pointerupPayload": "",
         "pointerupPayloadType": "str",
-        "x": 480,
-        "y": 340,
+        "x": 380,
+        "y": 1000,
         "wires": [
             []
         ]
@@ -651,8 +709,8 @@
         "height": 8,
         "className": "",
         "interpolation": "linear",
-        "x": 250,
-        "y": 460,
+        "x": 230,
+        "y": 700,
         "wires": [
             []
         ]
@@ -695,8 +753,8 @@
         "className": "",
         "typeIsComboBox": true,
         "msgTrigger": "onChange",
-        "x": 440,
-        "y": 460,
+        "x": 420,
+        "y": 700,
         "wires": [
             []
         ]
@@ -726,8 +784,8 @@
         "icon": "",
         "iconPosition": "left",
         "iconInnerPosition": "inside",
-        "x": 300,
-        "y": 540,
+        "x": 280,
+        "y": 780,
         "wires": [
             []
         ]
@@ -757,8 +815,8 @@
         "icon": "",
         "iconPosition": "left",
         "iconInnerPosition": "inside",
-        "x": 300,
-        "y": 600,
+        "x": 280,
+        "y": 840,
         "wires": [
             []
         ]
@@ -794,8 +852,8 @@
         "enablePointerup": false,
         "pointerupPayload": "",
         "pointerupPayloadType": "str",
-        "x": 450,
-        "y": 560,
+        "x": 430,
+        "y": 800,
         "wires": [
             []
         ]
@@ -827,8 +885,8 @@
         "colorTrack": "",
         "colorThumb": "",
         "showTextField": false,
-        "x": 210,
-        "y": 680,
+        "x": 190,
+        "y": 1180,
         "wires": [
             [
                 "10a56556b3d27653"
@@ -862,8 +920,8 @@
         "colorTrack": "",
         "colorThumb": "",
         "showTextField": false,
-        "x": 250,
-        "y": 740,
+        "x": 230,
+        "y": 1240,
         "wires": [
             [
                 "c47bab037f3e0e04"
@@ -895,8 +953,8 @@
         "icon": "",
         "iconPosition": "left",
         "iconInnerPosition": "inside",
-        "x": 430,
-        "y": 680,
+        "x": 410,
+        "y": 1180,
         "wires": [
             []
         ]
@@ -926,8 +984,8 @@
         "icon": "",
         "iconPosition": "left",
         "iconInnerPosition": "inside",
-        "x": 470,
-        "y": 740,
+        "x": 450,
+        "y": 1240,
         "wires": [
             []
         ]
@@ -963,8 +1021,8 @@
         "enablePointerup": false,
         "pointerupPayload": "",
         "pointerupPayloadType": "str",
-        "x": 220,
-        "y": 800,
+        "x": 200,
+        "y": 1300,
         "wires": [
             []
         ]
@@ -1009,8 +1067,8 @@
         "className": "",
         "passthru": false,
         "dropdownOptions": [],
-        "x": 230,
-        "y": 960,
+        "x": 190,
+        "y": 1380,
         "wires": [
             []
         ]
@@ -1046,8 +1104,8 @@
         "enablePointerup": false,
         "pointerupPayload": "",
         "pointerupPayloadType": "str",
-        "x": 280,
-        "y": 1020,
+        "x": 240,
+        "y": 1440,
         "wires": [
             []
         ]
@@ -1101,7 +1159,7 @@
         "passthru": false,
         "dropdownOptions": [],
         "x": 220,
-        "y": 1160,
+        "y": 1520,
         "wires": [
             []
         ]
@@ -1138,7 +1196,7 @@
         "pointerupPayload": "",
         "pointerupPayloadType": "str",
         "x": 280,
-        "y": 1220,
+        "y": 1580,
         "wires": [
             []
         ]
@@ -1147,6 +1205,7 @@
         "id": "7531f65bc4c0057d",
         "type": "mqtt in",
         "z": "68271b941d8c6e9c",
+        "g": "8090e33168dd99a5",
         "name": "",
         "topic": "temperature",
         "qos": "2",
@@ -1157,7 +1216,7 @@
         "rh": 0,
         "inputs": 0,
         "x": 130,
-        "y": 240,
+        "y": 80,
         "wires": [
             [
                 "8757896f056388f8"
@@ -1168,16 +1227,17 @@
         "id": "8757896f056388f8",
         "type": "function",
         "z": "68271b941d8c6e9c",
-        "name": "Parse Temperature func",
-        "func": "\nconst temperature = Number(msg.payload);\n\nif (!Number.isFinite(temperature)) {\n    return null;\n}\n\nmsg.payload = temperature;\nreturn msg;",
+        "g": "8090e33168dd99a5",
+        "name": "Parse Temperature",
+        "func": "if (typeof msg.payload !== \"string\" || msg.payload.trim() === \"\") {\n    return null;\n}\n\nconst temperature = Number(msg.payload);\n\nif (!Number.isFinite(temperature)) {\n    return null;\n}\n\nmsg.payload = temperature;\nreturn msg;",
         "outputs": 1,
         "timeout": 0,
         "noerr": 0,
         "initialize": "",
         "finalize": "",
         "libs": [],
-        "x": 330,
-        "y": 240,
+        "x": 310,
+        "y": 80,
         "wires": [
             [
                 "8a9a8b788efb2138"
@@ -1188,6 +1248,7 @@
         "id": "02eadaf69b633c19",
         "type": "mqtt in",
         "z": "68271b941d8c6e9c",
+        "g": "84ccf0f15dc7307f",
         "name": "",
         "topic": "water_level",
         "qos": "2",
@@ -1197,8 +1258,8 @@
         "rap": true,
         "rh": 0,
         "inputs": 0,
-        "x": 90,
-        "y": 40,
+        "x": 150,
+        "y": 520,
         "wires": [
             [
                 "f72820abdcdc3f0e"
@@ -1209,6 +1270,7 @@
         "id": "f72820abdcdc3f0e",
         "type": "function",
         "z": "68271b941d8c6e9c",
+        "g": "84ccf0f15dc7307f",
         "name": "water level decision ",
         "func": "const state = msg.payload;\nconst reminderInterval = 300000; // 5 minutes\n\n// Reset the alert when water is available.\nif (state === \"OK\") {\n    context.set(\"lastAlertAt\", null);\n    return null;\n}\n\n// Ignore invalid states.\nif (state !== \"LOW\") {\n    return null;\n}\n\nconst now = Date.now();\nconst lastAlertAt = context.get(\"lastAlertAt\");\n\nconst firstAlert = lastAlertAt === undefined || lastAlertAt === null;\n\n// Allow the first alert or a reminder.\nif (firstAlert || now - lastAlertAt >= reminderInterval) {\n    context.set(\"lastAlertAt\", now);\n    return msg;\n}\n\nreturn null;\n",
         "outputs": 1,
@@ -1217,8 +1279,8 @@
         "initialize": "",
         "finalize": "",
         "libs": [],
-        "x": 190,
-        "y": 100,
+        "x": 250,
+        "y": 580,
         "wires": [
             [
                 "508dca011d8bac73"
@@ -1229,6 +1291,7 @@
         "id": "508dca011d8bac73",
         "type": "change",
         "z": "68271b941d8c6e9c",
+        "g": "84ccf0f15dc7307f",
         "name": "change to ntfy message ",
         "rules": [
             {
@@ -1244,8 +1307,8 @@
         "from": "",
         "to": "",
         "reg": false,
-        "x": 390,
-        "y": 20,
+        "x": 450,
+        "y": 500,
         "wires": [
             [
                 "6edebd2218aa9f8c"
@@ -1256,6 +1319,7 @@
         "id": "6edebd2218aa9f8c",
         "type": "http request",
         "z": "68271b941d8c6e9c",
+        "g": "84ccf0f15dc7307f",
         "name": "ntfy alert",
         "method": "POST",
         "ret": "txt",
@@ -1275,10 +1339,118 @@
                 "valueValue": ""
             }
         ],
-        "x": 460,
-        "y": 120,
+        "x": 520,
+        "y": 600,
         "wires": [
             []
+        ]
+    },
+    {
+        "id": "3194a0e0e0d65bee",
+        "type": "function",
+        "z": "68271b941d8c6e9c",
+        "g": "4864853a6cb983c1",
+        "name": "Parse Moisture",
+        "func": "\nif (typeof msg.payload !== \"string\" || msg.payload.trim() === \"\") {\n    return null;\n}\n\nconst moisture = Number(msg.payload);\n\nif (!Number.isFinite(moisture) || moisture < 0 || moisture > 100) {\n    return null;\n}\n\nmsg.payload = moisture;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 200,
+        "y": 320,
+        "wires": [
+            [
+                "5278065f32525ccf"
+            ]
+        ]
+    },
+    {
+        "id": "fe27c8e0cdfcf963",
+        "type": "mqtt in",
+        "z": "68271b941d8c6e9c",
+        "g": "4864853a6cb983c1",
+        "name": "",
+        "topic": "soil_moisture",
+        "qos": "2",
+        "datatype": "utf8",
+        "broker": "9a4c616cb454de78",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 130,
+        "y": 220,
+        "wires": [
+            [
+                "3194a0e0e0d65bee"
+            ]
+        ]
+    },
+    {
+        "id": "22715c85a3d51446",
+        "type": "http request",
+        "z": "68271b941d8c6e9c",
+        "g": "4864853a6cb983c1",
+        "name": "write ThingSpeak",
+        "method": "POST",
+        "ret": "txt",
+        "paytoqs": "ignore",
+        "url": "https://api.thingspeak.com/update",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [],
+        "x": 570,
+        "y": 380,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "5278065f32525ccf",
+        "type": "function",
+        "z": "68271b941d8c6e9c",
+        "g": "4864853a6cb983c1",
+        "name": "Prepare Request ",
+        "func": "\nconst writeKey = env.get(\"THINGSPEAK_WRITE_API_KEY\");\n\nif (!writeKey) {\n    node.error(\"Missing ThingSpeak Write API Key\");\n    return null;\n}\n\nmsg.headers = {\n    \"Content-Type\": \"application/json\",\n    \"THINGSPEAKAPIKEY\": writeKey\n};\n\nmsg.payload = JSON.stringify({\n    field1: msg.payload\n});\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 390,
+        "y": 220,
+        "wires": [
+            [
+                "ae8259d3b9da32f5"
+            ]
+        ]
+    },
+    {
+        "id": "ae8259d3b9da32f5",
+        "type": "function",
+        "z": "68271b941d8c6e9c",
+        "g": "4864853a6cb983c1",
+        "name": "Rate limit ",
+        "func": "\nconst interval = 60000; // One minute\nconst now = Date.now();\nconst lastAttemptAt = context.get(\"lastAttemptAt\");\n\nif (lastAttemptAt !== undefined &&\n    now - lastAttemptAt < interval) {\n    return null;\n}\n\ncontext.set(\"lastAttemptAt\", now);\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 460,
+        "y": 300,
+        "wires": [
+            [
+                "22715c85a3d51446"
+            ]
         ]
     }
 ]
