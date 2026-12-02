@@ -445,7 +445,7 @@
         "styleGlow": false,
         "className": "",
         "x": 110,
-        "y": 180,
+        "y": 320,
         "wires": [
             []
         ]
@@ -499,7 +499,7 @@
         "styleGlow": false,
         "className": "",
         "x": 110,
-        "y": 240,
+        "y": 380,
         "wires": [
             []
         ]
@@ -552,8 +552,8 @@
         "styleRounded": true,
         "styleGlow": false,
         "className": "",
-        "x": 610,
-        "y": 100,
+        "x": 550,
+        "y": 240,
         "wires": [
             []
         ]
@@ -590,7 +590,7 @@
         "pointerupPayload": "",
         "pointerupPayloadType": "str",
         "x": 480,
-        "y": 200,
+        "y": 340,
         "wires": [
             []
         ]
@@ -652,7 +652,7 @@
         "className": "",
         "interpolation": "linear",
         "x": 250,
-        "y": 400,
+        "y": 460,
         "wires": [
             []
         ]
@@ -696,61 +696,7 @@
         "typeIsComboBox": true,
         "msgTrigger": "onChange",
         "x": 440,
-        "y": 400,
-        "wires": [
-            []
-        ]
-    },
-    {
-        "id": "d1894adff52c29a9",
-        "type": "ui-gauge",
-        "z": "68271b941d8c6e9c",
-        "name": "Water-Level",
-        "group": "e2935a01174e093b",
-        "order": 4,
-        "value": "payload",
-        "valueType": "msg",
-        "width": "3",
-        "height": "3",
-        "gtype": "gauge-half",
-        "gstyle": "rounded",
-        "title": "Mực nước bình ",
-        "alwaysShowTitle": false,
-        "floatingTitlePosition": "top-left",
-        "units": "%",
-        "icon": "",
-        "prefix": "",
-        "suffix": "",
-        "segments": [
-            {
-                "from": "0",
-                "color": "#5cd65c",
-                "text": "",
-                "textType": "label"
-            },
-            {
-                "from": "50",
-                "color": "#ffc800",
-                "text": "",
-                "textType": "label"
-            },
-            {
-                "from": "100",
-                "color": "#ea5353",
-                "text": "",
-                "textType": "label"
-            }
-        ],
-        "min": 0,
-        "max": "100",
-        "sizeThickness": 16,
-        "sizeGap": 4,
-        "sizeKeyThickness": 8,
-        "styleRounded": true,
-        "styleGlow": false,
-        "className": "",
-        "x": 310,
-        "y": 240,
+        "y": 460,
         "wires": [
             []
         ]
@@ -781,7 +727,7 @@
         "iconPosition": "left",
         "iconInnerPosition": "inside",
         "x": 300,
-        "y": 480,
+        "y": 540,
         "wires": [
             []
         ]
@@ -812,7 +758,7 @@
         "iconPosition": "left",
         "iconInnerPosition": "inside",
         "x": 300,
-        "y": 540,
+        "y": 600,
         "wires": [
             []
         ]
@@ -849,7 +795,7 @@
         "pointerupPayload": "",
         "pointerupPayloadType": "str",
         "x": 450,
-        "y": 500,
+        "y": 560,
         "wires": [
             []
         ]
@@ -1204,14 +1150,14 @@
         "name": "",
         "topic": "temperature",
         "qos": "2",
-        "datatype": "auto-detect",
+        "datatype": "utf8",
         "broker": "9a4c616cb454de78",
         "nl": false,
         "rap": true,
         "rh": 0,
         "inputs": 0,
-        "x": 190,
-        "y": 100,
+        "x": 130,
+        "y": 240,
         "wires": [
             [
                 "8757896f056388f8"
@@ -1230,12 +1176,109 @@
         "initialize": "",
         "finalize": "",
         "libs": [],
-        "x": 390,
-        "y": 100,
+        "x": 330,
+        "y": 240,
         "wires": [
             [
                 "8a9a8b788efb2138"
             ]
+        ]
+    },
+    {
+        "id": "02eadaf69b633c19",
+        "type": "mqtt in",
+        "z": "68271b941d8c6e9c",
+        "name": "",
+        "topic": "water_level",
+        "qos": "2",
+        "datatype": "utf8",
+        "broker": "9a4c616cb454de78",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 90,
+        "y": 40,
+        "wires": [
+            [
+                "f72820abdcdc3f0e"
+            ]
+        ]
+    },
+    {
+        "id": "f72820abdcdc3f0e",
+        "type": "function",
+        "z": "68271b941d8c6e9c",
+        "name": "water level decision ",
+        "func": "const state = msg.payload;\nconst reminderInterval = 300000; // 5 minutes\n\n// Reset the alert when water is available.\nif (state === \"OK\") {\n    context.set(\"lastAlertAt\", null);\n    return null;\n}\n\n// Ignore invalid states.\nif (state !== \"LOW\") {\n    return null;\n}\n\nconst now = Date.now();\nconst lastAlertAt = context.get(\"lastAlertAt\");\n\nconst firstAlert = lastAlertAt === undefined || lastAlertAt === null;\n\n// Allow the first alert or a reminder.\nif (firstAlert || now - lastAlertAt >= reminderInterval) {\n    context.set(\"lastAlertAt\", now);\n    return msg;\n}\n\nreturn null;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 190,
+        "y": 100,
+        "wires": [
+            [
+                "508dca011d8bac73"
+            ]
+        ]
+    },
+    {
+        "id": "508dca011d8bac73",
+        "type": "change",
+        "z": "68271b941d8c6e9c",
+        "name": "change to ntfy message ",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "Bình đã hết nước. Vui lòng bổ sung nước!",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 390,
+        "y": 20,
+        "wires": [
+            [
+                "6edebd2218aa9f8c"
+            ]
+        ]
+    },
+    {
+        "id": "6edebd2218aa9f8c",
+        "type": "http request",
+        "z": "68271b941d8c6e9c",
+        "name": "ntfy alert",
+        "method": "POST",
+        "ret": "txt",
+        "paytoqs": "ignore",
+        "url": "https://ntfy.sh/smawa-thinh",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [
+            {
+                "keyType": "Content-Type",
+                "keyValue": "",
+                "valueType": "text/plain",
+                "valueValue": ""
+            }
+        ],
+        "x": 460,
+        "y": 120,
+        "wires": [
+            []
         ]
     }
 ]

@@ -25,18 +25,18 @@ void loop()
 
   // -------- CB1 - Temperature --------------------
 
-  // float temperature = 0;
-  // bool isReadTemp = Temperature::readCelsius(temperature);
-  // if (isReadTemp)
-  // {
-  //   String payload(temperature, 1);
+  float temperature = 0;
+  bool isReadTemp = Temperature::readCelsius(temperature);
+  if (isReadTemp)
+  {
+    String payload(temperature, 1);
 
-  //   bool sent = Connectivity::publish(Config::TEMPERATURE_TOPIC, payload.c_str(), false);
+    bool sent = Connectivity::publish(Config::TEMPERATURE_TOPIC, payload.c_str(), false);
 
-  //   Serial.println(sent ? "Publish Temperature OK" : "Publish Temperature failed");
-  // }
-  // else
-  //   Serial.println("Failed to read temperature");
+    Serial.println(sent ? "Publish Temperature OK" : "Publish Temperature failed");
+  }
+  else
+    Serial.println("Failed to read temperature");
 
 
 
