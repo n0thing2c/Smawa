@@ -1,5 +1,15 @@
 
 *.backup
+
+
+/ESP32/include/config.h
+/.env
+/node-red/.env
+
+
+/ESP32/.pio/
+/ESP32/.vscode/
+/node_modules/
 # Prerequisites
 *.d
 
@@ -69,4 +79,5 @@ vcpkg_installed/
 Testing/
 .cache/
 
-.vscode 
+.vscode/
+flows_cred.json
