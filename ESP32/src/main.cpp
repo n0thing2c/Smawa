@@ -3,6 +3,7 @@
 #include "config.h"
 #include "connectivity.h"
 #include "water-level.h"
+#include "light.h"
 
 void setup()
 {
@@ -10,6 +11,7 @@ void setup()
   Connectivity::begin();
   Temperature::begin();
   WaterLevel::begin();
+  Light::begin();
 }
 
 void loop()
@@ -51,5 +53,20 @@ void loop()
 
   Serial.println(sent ? "Publish Water Level OK" : "Publish Water Level failed");
   
+   // ---------- NC2 - Light --------
+  float lightPercent = 0;
+  bool isReadLight = Light::readPercent(lightPercent);
+  if(isReadLight)
+  {
+    String payload(lightPercent, 1);
+
+    bool sent = Connectivity::publish(Config::LIGHT_TOPIC, payload.c_str(), false);
+    Serial.printf("Light: %.1f %%\n", lightPercent);
+
+    Serial.println(sent ? "Publish Light OK" : "Publish Light failed");
+  }
+  else{
+    Serial.println("Invalid light calibration");
+  }
   
 }
