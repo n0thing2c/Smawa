@@ -4,11 +4,40 @@
 #include "connectivity.h"
 #include "water-level.h"
 #include "light.h"
+#include "buzzer.h"
+#include "soil-moisture.h"
+#include "pump.h"
+
+void onMqttMessage(char *topic, byte *payload, unsigned int length)
+{
+  if (String(topic) != Config::BUZZER_TOPIC)
+  {
+    return;
+  }
+
+  String command;
+
+  for (unsigned int i = 0; i < length; i++)
+  {
+    command += static_cast<char>(payload[i]);
+  }
+
+  command.trim();
+
+  if (command == "BUZZER_ON")
+  {
+    Buzzer::start();
+  }
+}
 
 void setup()
 {
   Serial.begin(115200);
+  Pump::begin();
+  SoilMoisture::begin();
+  Buzzer::begin();
   Connectivity::begin();
+  Connectivity::setMessageCallback(onMqttMessage);
   Temperature::begin();
   WaterLevel::begin();
   Light::begin();
@@ -17,11 +46,13 @@ void setup()
 void loop()
 {
   Connectivity::loop();
+  Buzzer::loop();
 
   static unsigned long lastPublish = 0;
   unsigned long now = millis();
-  if (now - lastPublish < 5000) {
-      return;
+  if (now - lastPublish < 5000)
+  {
+    return;
   }
   lastPublish = now;
 
@@ -40,10 +71,8 @@ void loop()
   else
     Serial.println("Failed to read temperature");
 
-
-
   // ------ NC6 - Water Level and ntfy --------
-  
+
   bool lowWater = WaterLevel::isWaterLow();
   Serial.println(lowWater ? "Water level LOW" : "Water level OK");
 
@@ -52,11 +81,11 @@ void loop()
   bool sent = Connectivity::publish(Config::WATER_LEVEL_TOPIC, payload, false);
 
   Serial.println(sent ? "Publish Water Level OK" : "Publish Water Level failed");
-  
-   // ---------- NC2 - Light --------
+
+  // ---------- NC2 - Light --------
   float lightPercent = 0;
   bool isReadLight = Light::readPercent(lightPercent);
-  if(isReadLight)
+  if (isReadLight)
   {
     String payload(lightPercent, 1);
 
@@ -65,8 +94,32 @@ void loop()
 
     Serial.println(sent ? "Publish Light OK" : "Publish Light failed");
   }
-  else{
+  else
+  {
     Serial.println("Invalid light calibration");
   }
-  
+
+  // ---------- NC1 - Soil Moisture and Pump ----------
+  float moisturePercent = 0;
+
+  bool isReadMoisture = SoilMoisture::readPercent(moisturePercent);
+
+  if(isReadMoisture)
+  {
+    Pump::update(moisturePercent, lowWater);
+    String moisturePayload(moisturePercent, 1);
+
+    bool sentMoisture = Connectivity::publish(Config::SOIL_MOISTURE_TOPIC, moisturePayload.c_str(), false);
+
+    Serial.printf("Soil moisture: %.1f %%\n", moisturePercent);
+
+    Serial.println(sentMoisture ? "Publish Soil Moisture OK" : "Publish Soil Moisture failed");
+
+  }
+  else
+  {
+    Pump::stop();
+
+    Serial.println("Invalid soil calibration");
+  }
 }

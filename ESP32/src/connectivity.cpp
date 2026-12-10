@@ -70,6 +70,8 @@ namespace Connectivity
                 if (connected)
                 {
                     Serial.println("MQTT connected");
+                    mqttClient.subscribe(Config::BUZZER_TOPIC);
+
                 }
                 else
                 {
@@ -90,5 +92,11 @@ namespace Connectivity
     {
         bool isPublished = mqttClient.publish(topic, payload, retained);
         return isPublished;
+    }
+
+    void setMessageCallback(
+        void (*callback)(char *, byte *, unsigned int))
+    {
+        mqttClient.setCallback(callback);
     }
 }
