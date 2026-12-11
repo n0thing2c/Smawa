@@ -31,7 +31,7 @@ const int SOIL_WET_RAW = 1500;
 const float PUMP_ON_THRESHOLD = 40.0f;
 const float PUMP_OFF_THRESHOLD = 45.0f;
 
-const bool PUMP_ACTIVE_LOW = true;
+const bool PUMP_ACTIVE_LOW = false; // Relay turns on with HIGH.
 
 
 const unsigned long BUZZER_DURATION_MS = 10000;}

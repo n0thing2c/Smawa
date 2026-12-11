@@ -1,1 +1,1642 @@
-[{"id":"68271b941d8c6e9c","type":"tab","label":"Flow 7","disabled":false,"info":"","env":[]},{"id":"84ccf0f15dc7307f","type":"group","z":"68271b941d8c6e9c","name":"NC6","style":{"label":true},"nodes":["02eadaf69b633c19","f72820abdcdc3f0e","508dca011d8bac73","6edebd2218aa9f8c"],"x":54,"y":459,"w":552,"h":182},{"id":"8090e33168dd99a5","type":"group","z":"68271b941d8c6e9c","name":"CB1","style":{"label":true},"nodes":["8a9a8b788efb2138","7531f65bc4c0057d","8757896f056388f8"],"x":34,"y":39,"w":612,"h":82},{"id":"4864853a6cb983c1","type":"group","z":"68271b941d8c6e9c","name":"NC4","style":{"label":true},"nodes":["5278065f32525ccf","3194a0e0e0d65bee","fe27c8e0cdfcf963","22715c85a3d51446","ae8259d3b9da32f5"],"x":34,"y":179,"w":652,"h":242},{"id":"039d0dea158d1ca6","type":"group","z":"68271b941d8c6e9c","name":"NC5","style":{"label":true},"nodes":["c08c18459524ca48","6c85f1e8dfe4ad26","6e7f02472fc0750e","614e4e7d1e4d98bc","0a95be65d13c6721","e973f4c6b3fc304f","d5ef93a8e5a86b6b","985f437e87899940","8af6e2e40f2c19b3"],"x":14,"y":679,"w":832,"h":322},{"id":"9cc16b55a1413458","type":"group","z":"68271b941d8c6e9c","name":"NC2","style":{"label":true},"nodes":["386555c2aa6398a0","e0fac70de135ebad","84607a1a65c6fd4a"],"x":14,"y":1259,"w":672,"h":82},{"id":"6e817d5b6348fe22","type":"group","z":"68271b941d8c6e9c","name":"CB2","style":{"label":true},"nodes":["a0b68a9327bab5e2","c8e0bc40402bab92","59c50078a2a793c1"],"x":14,"y":1019,"w":792,"h":82},{"id":"5b3b6eea24671848","type":"group","z":"68271b941d8c6e9c","name":"NC1","style":{"label":true},"nodes":["74f2ba259c2e948b","42fdcf2024e1af4f","3269c9f7b65cb49f"],"x":14,"y":1139,"w":672,"h":82},{"id":"72015a79a30c3b04","type":"junction","z":"68271b941d8c6e9c","x":560,"y":1640,"wires":[[]]},{"id":"253e6d2f122b87fc","type":"ui-base","name":"My Dashboard","path":"/dashboard","appIcon":"","includeClientData":true,"acceptsClientConfig":["ui-notification","ui-control"],"showPathInSidebar":false,"headerContent":"page","navigationStyle":"default","titleBarStyle":"default","showReconnectNotification":true,"notificationDisplayTime":1,"showDisconnectNotification":true,"allowInstall":false},{"id":"3bc266eb9eee3ca7","type":"ui-theme","name":"Default Theme","colors":{"surface":"#fcfcfd","primary":"#0d74ce","bgPage":"#f9f9fb","groupBg":"#ffffff","groupOutline":"#d9d9e0"},"sizes":{"density":"default","pagePadding":"12px","groupGap":"12px","groupBorderRadius":"4px","widgetGap":"12px"}},{"id":"621d8bc617924400","type":"ui-theme","name":"Irrigation Light Teal","colors":{"surface":"#ffffff","primary":"#007e85","bgPage":"#eef3f7","groupBg":"#ffffff","groupOutline":"#e2e8ee"},"sizes":{"density":"default","pagePadding":"16px","groupGap":"12px","groupBorderRadius":"14px","widgetGap":"12px"}},{"id":"b3f438a624ad47ee","type":"ui-theme","name":"Smawa","colors":{"surface":"#008c95","primary":"#009688","bgPage":"#f1f5f9","groupBg":"#ffffff","groupOutline":"#d8e0e8"},"sizes":{"density":"default","pagePadding":"12px","groupGap":"12px","groupBorderRadius":"4px","widgetGap":"12px"}},{"id":"231d40ee86b8ef99","type":"ui-page","name":"Home","ui":"253e6d2f122b87fc","path":"/home","icon":"home","layout":"grid","theme":"b3f438a624ad47ee","breakpoints":[{"name":"Default","px":"0","cols":"3"},{"name":"Tablet","px":"576","cols":"6"},{"name":"Small Desktop","px":"768","cols":"9"},{"name":"Desktop","px":"1024","cols":"12"}],"tabs":[],"order":1,"className":"","visible":"true","disabled":"false"},{"id":"2ea8069f821aa65d","type":"ui-page","name":"Chart","ui":"253e6d2f122b87fc","path":"/chart","icon":"home","layout":"grid","theme":"b3f438a624ad47ee","breakpoints":[{"name":"Default","px":"0","cols":"3"},{"name":"Tablet","px":"576","cols":"6"},{"name":"Small Desktop","px":"768","cols":"9"},{"name":"Desktop","px":"1024","cols":"12"}],"tabs":[],"order":2,"className":"","visible":"true","disabled":"false"},{"id":"fdf51e404fea0921","type":"ui-page","name":"Configuration","ui":"253e6d2f122b87fc","path":"/configuration ","icon":"home","layout":"grid","theme":"b3f438a624ad47ee","breakpoints":[{"name":"Default","px":"0","cols":"3"},{"name":"Tablet","px":"576","cols":"6"},{"name":"Small Desktop","px":"768","cols":"9"},{"name":"Desktop","px":"1024","cols":"12"}],"tabs":[],"order":3,"className":"","visible":"true","disabled":"false"},{"id":"cfe8a702405570d6","type":"ui-page","name":"Sign-in","ui":"253e6d2f122b87fc","path":"/sign-in","icon":"home","layout":"grid","theme":"b3f438a624ad47ee","breakpoints":[{"name":"Default","px":"0","cols":"3"},{"name":"Tablet","px":"576","cols":"6"},{"name":"Small Desktop","px":"768","cols":"9"},{"name":"Desktop","px":"1024","cols":"12"}],"tabs":[],"order":4,"className":"","visible":"false","disabled":"false"},{"id":"9c80eaad26de392d","type":"ui-page","name":"Sign-up","ui":"253e6d2f122b87fc","path":"/sign-up","icon":"home","layout":"grid","theme":"b3f438a624ad47ee","breakpoints":[{"name":"Default","px":"0","cols":"3"},{"name":"Tablet","px":"576","cols":"6"},{"name":"Small Desktop","px":"768","cols":"9"},{"name":"Desktop","px":"1024","cols":"12"}],"tabs":[],"order":5,"className":"","visible":"false","disabled":"false"},{"id":"e2935a01174e093b","type":"ui-group","name":"Sensors","page":"231d40ee86b8ef99","width":"12","height":1,"order":1,"showTitle":true,"className":"","visible":"true","disabled":"false","groupType":"default","keepLoaded":false,"tab":""},{"id":"4f8589fc78764988","type":"ui-group","name":"Control","page":"231d40ee86b8ef99","width":6,"height":1,"order":2,"showTitle":true,"className":"","visible":"true","disabled":"false","groupType":"default","keepLoaded":false,"tab":""},{"id":"e708e7299527ae86","type":"ui-group","name":"History ","page":"2ea8069f821aa65d","width":"12","height":1,"order":1,"showTitle":true,"className":"","visible":"true","disabled":"false","groupType":"default","keepLoaded":false,"tab":""},{"id":"24e0d09791531dad","type":"ui-group","name":"Config ","page":"fdf51e404fea0921","width":"12","height":1,"order":1,"showTitle":true,"className":"","visible":"true","disabled":"false","groupType":"default","keepLoaded":false,"tab":""},{"id":"9d29c23c70fb67a2","type":"ui-group","name":"sign-in","page":"cfe8a702405570d6","width":6,"height":1,"order":1,"showTitle":true,"className":"","visible":"true","disabled":"false","groupType":"default","keepLoaded":false,"tab":""},{"id":"f684228572a7c878","type":"ui-group","name":"sign-up ","page":"9c80eaad26de392d","width":6,"height":1,"order":1,"showTitle":true,"className":"","visible":"true","disabled":"false","groupType":"default","keepLoaded":false,"tab":""},{"id":"9a4c616cb454de78","type":"mqtt-broker","name":"MQTT-Smawa","broker":"localhost","port":1883,"clientid":"","autoConnect":true,"usetls":false,"protocolVersion":4,"keepalive":60,"cleansession":true,"autoUnsubscribe":true,"birthTopic":"","birthQos":"0","birthRetain":"false","birthPayload":"","birthMsg":{},"closeTopic":"","closeQos":"0","closeRetain":"false","closePayload":"","closeMsg":{},"willTopic":"","willQos":"0","willRetain":"false","willPayload":"","willMsg":{},"userProps":"","sessionExpiry":""},{"id":"74f2ba259c2e948b","type":"ui-gauge","z":"68271b941d8c6e9c","g":"5b3b6eea24671848","name":"Soil-Moisture ","group":"e2935a01174e093b","order":1,"value":"payload","valueType":"msg","width":"3","height":"3","gtype":"gauge-half","gstyle":"rounded","title":"Độ ẩm đất ","alwaysShowTitle":false,"floatingTitlePosition":"top-left","units":"%","icon":"","prefix":"","suffix":"","segments":[{"from":"100","color":"#5cd65c","text":"","textType":"label"},{"from":"25","color":"#ffc800","text":"","textType":"label"},{"from":"0","color":"#ea5353","text":"","textType":"label"}],"min":0,"max":"100","sizeThickness":16,"sizeGap":4,"sizeKeyThickness":8,"styleRounded":true,"styleGlow":false,"className":"","x":590,"y":1180,"wires":[[]]},{"id":"84607a1a65c6fd4a","type":"ui-gauge","z":"68271b941d8c6e9c","g":"9cc16b55a1413458","name":"Luminous-intensity","group":"e2935a01174e093b","order":3,"value":"payload","valueType":"msg","width":"3","height":"3","gtype":"gauge-half","gstyle":"rounded","title":"Cường độ sáng ","alwaysShowTitle":false,"floatingTitlePosition":"top-left","units":"%","icon":"","prefix":"","suffix":"","segments":[{"from":"70","color":"#5cd65c","text":"","textType":"label"},{"from":"30","color":"#ffc800","text":"","textType":"label"},{"from":"0","color":"#ea5353","text":"","textType":"label"}],"min":0,"max":"100","sizeThickness":16,"sizeGap":4,"sizeKeyThickness":8,"styleRounded":true,"styleGlow":false,"className":"","x":570,"y":1300,"wires":[[]]},{"id":"8a9a8b788efb2138","type":"ui-gauge","z":"68271b941d8c6e9c","g":"8090e33168dd99a5","name":"Temperature ","group":"e2935a01174e093b","order":2,"value":"payload","valueType":"msg","width":"3","height":"3","gtype":"gauge-half","gstyle":"rounded","title":"Nhiệt độ không khí ","alwaysShowTitle":false,"floatingTitlePosition":"top-left","units":"°C","icon":"","prefix":"","suffix":"","segments":[{"from":"0","color":"#0729cf","text":"","textType":"label"},{"from":"25","color":"#ffc800","text":"","textType":"label"},{"from":"50","color":"#ea5353","text":"","textType":"label"}],"min":0,"max":"50","sizeThickness":16,"sizeGap":4,"sizeKeyThickness":8,"styleRounded":true,"styleGlow":false,"className":"","x":550,"y":80,"wires":[[]]},{"id":"a0b68a9327bab5e2","type":"ui-button","z":"68271b941d8c6e9c","g":"6e817d5b6348fe22","group":"4f8589fc78764988","name":"Buzzer-button","label":"Bật còi","order":1,"width":0,"height":0,"emulateClick":false,"tooltip":"","color":"","bgcolor":"","className":"","icon":"","iconPosition":"left","payload":"BUZZER_ON","payloadType":"str","topic":"topic","topicType":"msg","buttonColor":"","textColor":"","iconColor":"","enableClick":true,"enablePointerdown":false,"pointerdownPayload":"","pointerdownPayloadType":"str","enablePointerup":false,"pointerupPayload":"","pointerupPayloadType":"str","x":120,"y":1060,"wires":[["c8e0bc40402bab92"]]},{"id":"c08c18459524ca48","type":"ui-chart","z":"68271b941d8c6e9c","g":"039d0dea158d1ca6","group":"e708e7299527ae86","name":"","label":"Độ ẩm đất theo thời gian","order":5,"chartType":"line","category":"topic","categoryType":"msg","xAxisLabel":"Thời gian","xAxisProperty":"x","xAxisPropertyType":"property","xAxisType":"time","xAxisFormat":"{dd}/{MM} {HH}:{mm}","xAxisFormatType":"custom","xmin":"","xmax":"","yAxisLabel":"%","yAxisProperty":"y","yAxisPropertyType":"property","ymin":"0","ymax":"100","bins":10,"action":"replace","stackSeries":false,"pointShape":"circle","pointRadius":4,"showLegend":true,"removeOlder":"0","removeOlderUnit":"3600","removeOlderPoints":"","colors":["#0095ff","#ff0000","#ff7f0e","#2ca02c","#a347e1","#d62728","#ff9896","#9467bd","#c5b0d5"],"textColor":["#666666"],"textColorDefault":true,"gridColor":["#e5e5e5"],"gridColorDefault":true,"width":6,"height":8,"className":"","interpolation":"linear","x":710,"y":860,"wires":[[]]},{"id":"6c85f1e8dfe4ad26","type":"ui-dropdown","z":"68271b941d8c6e9c","g":"039d0dea158d1ca6","group":"e708e7299527ae86","name":"","label":"","tooltip":"","order":4,"width":0,"height":0,"passthru":false,"multiple":false,"chips":false,"clearable":false,"options":[{"label":"24 giờ ","value":"24h","type":"str"},{"label":"7 ngày ","value":"7d","type":"str"},{"label":"Tùy chọn ","value":"custom","type":"str"}],"payload":"","topic":"range","topicType":"str","className":"","typeIsComboBox":true,"msgTrigger":"onChange","x":160,"y":720,"wires":[["e973f4c6b3fc304f"]]},{"id":"6e7f02472fc0750e","type":"ui-text-input","z":"68271b941d8c6e9c","g":"039d0dea158d1ca6","group":"e708e7299527ae86","name":"","label":"Từ ngày ","order":3,"width":0,"height":0,"topic":"startDate","topicType":"str","mode":"date","tooltip":"","delay":300,"passthru":true,"sendOnDelay":false,"sendOnBlur":true,"sendOnEnter":true,"className":"","clearable":false,"sendOnClear":false,"icon":"","iconPosition":"left","iconInnerPosition":"inside","x":160,"y":780,"wires":[["e973f4c6b3fc304f"]]},{"id":"614e4e7d1e4d98bc","type":"ui-text-input","z":"68271b941d8c6e9c","g":"039d0dea158d1ca6","group":"e708e7299527ae86","name":"","label":"Đến ngày ","order":2,"width":0,"height":0,"topic":"endDate","topicType":"str","mode":"date","tooltip":"","delay":300,"passthru":true,"sendOnDelay":false,"sendOnBlur":true,"sendOnEnter":true,"className":"","clearable":false,"sendOnClear":false,"icon":"","iconPosition":"left","iconInnerPosition":"inside","x":160,"y":840,"wires":[["e973f4c6b3fc304f"]]},{"id":"0a95be65d13c6721","type":"ui-button","z":"68271b941d8c6e9c","g":"039d0dea158d1ca6","group":"e708e7299527ae86","name":"","label":"Xem biểu đồ ","order":1,"width":0,"height":0,"emulateClick":false,"tooltip":"","color":"","bgcolor":"","className":"","icon":"","iconPosition":"left","payload":"","payloadType":"str","topic":"topic","topicType":"msg","buttonColor":"","textColor":"","iconColor":"","enableClick":true,"enablePointerdown":false,"pointerdownPayload":"","pointerdownPayloadType":"str","enablePointerup":false,"pointerupPayload":"","pointerupPayloadType":"str","x":110,"y":960,"wires":[["d5ef93a8e5a86b6b"]]},{"id":"27e2a9a3f00bf771","type":"ui-button","z":"68271b941d8c6e9c","group":"24e0d09791531dad","name":"","label":"Lưu Cấu hình ","order":3,"width":0,"height":0,"emulateClick":false,"tooltip":"","color":"","bgcolor":"","className":"","icon":"","iconPosition":"left","payload":"SAVE_CONFIG ","payloadType":"str","topic":"topic","topicType":"msg","buttonColor":"","textColor":"","iconColor":"","enableClick":true,"enablePointerdown":false,"pointerdownPayload":"","pointerdownPayloadType":"str","enablePointerup":false,"pointerupPayload":"","pointerupPayloadType":"str","x":520,"y":1440,"wires":[[]]},{"id":"1ca3b22b622083aa","type":"ui-form","z":"68271b941d8c6e9c","name":"","group":"9d29c23c70fb67a2","label":"Đăng nhập ","order":2,"width":0,"height":0,"options":[{"label":"Username ","key":"username ","type":"text","required":true,"rows":null},{"label":"Password ","key":"password","type":"password","required":true,"rows":null}],"formValue":{"username ":"","password":""},"payload":"","submit":"Đăng nhập ","cancel":"","resetOnSubmit":true,"topic":"topic","topicType":"msg","splitLayout":"","className":"","passthru":false,"dropdownOptions":[],"x":190,"y":1380,"wires":[[]]},{"id":"4d274b8286fb0e48","type":"ui-button","z":"68271b941d8c6e9c","group":"9d29c23c70fb67a2","name":"","label":"Chưa có account? Đăng ký ","order":1,"width":0,"height":0,"emulateClick":false,"tooltip":"","color":"","bgcolor":"","className":"","icon":"","iconPosition":"left","payload":"","payloadType":"str","topic":"topic","topicType":"msg","buttonColor":"","textColor":"","iconColor":"","enableClick":true,"enablePointerdown":false,"pointerdownPayload":"","pointerdownPayloadType":"str","enablePointerup":false,"pointerupPayload":"","pointerupPayloadType":"str","x":240,"y":1440,"wires":[[]]},{"id":"1eeccdbaae9f58f8","type":"ui-form","z":"68271b941d8c6e9c","name":"","group":"f684228572a7c878","label":"Đăng ký ","order":1,"width":0,"height":0,"options":[{"label":"Username ","key":"username ","type":"text","required":true,"rows":null},{"label":"Password ","key":"password","type":"password","required":true,"rows":null},{"label":"Confirm Password ","key":"confirm_password ","type":"password","required":true,"rows":null}],"formValue":{"username ":"","password":"","confirm_password ":""},"payload":"","submit":"Đăng nhập ","cancel":"","resetOnSubmit":true,"topic":"topic","topicType":"msg","splitLayout":"","className":"","passthru":false,"dropdownOptions":[],"x":220,"y":1520,"wires":[[]]},{"id":"db1794736a386be7","type":"ui-button","z":"68271b941d8c6e9c","group":"f684228572a7c878","name":"","label":"Đã có account? Đăng nhập ","order":2,"width":0,"height":0,"emulateClick":false,"tooltip":"","color":"","bgcolor":"","className":"","icon":"","iconPosition":"left","payload":"","payloadType":"str","topic":"topic","topicType":"msg","buttonColor":"","textColor":"","iconColor":"","enableClick":true,"enablePointerdown":false,"pointerdownPayload":"","pointerdownPayloadType":"str","enablePointerup":false,"pointerupPayload":"","pointerupPayloadType":"str","x":280,"y":1580,"wires":[[]]},{"id":"7531f65bc4c0057d","type":"mqtt in","z":"68271b941d8c6e9c","g":"8090e33168dd99a5","name":"","topic":"temperature","qos":"2","datatype":"utf8","broker":"9a4c616cb454de78","nl":false,"rap":true,"rh":0,"inputs":0,"x":130,"y":80,"wires":[["8757896f056388f8"]]},{"id":"8757896f056388f8","type":"function","z":"68271b941d8c6e9c","g":"8090e33168dd99a5","name":"Parse Temperature","func":"if (typeof msg.payload !== \"string\" || msg.payload.trim() === \"\") {\n    return null;\n}\n\nconst temperature = Number(msg.payload);\n\nif (!Number.isFinite(temperature)) {\n    return null;\n}\n\nmsg.payload = temperature;\nreturn msg;","outputs":1,"timeout":0,"noerr":0,"initialize":"","finalize":"","libs":[],"x":310,"y":80,"wires":[["8a9a8b788efb2138"]]},{"id":"02eadaf69b633c19","type":"mqtt in","z":"68271b941d8c6e9c","g":"84ccf0f15dc7307f","name":"","topic":"water_level","qos":"2","datatype":"utf8","broker":"9a4c616cb454de78","nl":false,"rap":true,"rh":0,"inputs":0,"x":150,"y":520,"wires":[["f72820abdcdc3f0e"]]},{"id":"f72820abdcdc3f0e","type":"function","z":"68271b941d8c6e9c","g":"84ccf0f15dc7307f","name":"water level decision ","func":"const state = msg.payload;\nconst reminderInterval = 300000; // 5 minutes\n\n// Reset the alert when water is available.\nif (state === \"OK\") {\n    context.set(\"lastAlertAt\", null);\n    return null;\n}\n\n// Ignore invalid states.\nif (state !== \"LOW\") {\n    return null;\n}\n\nconst now = Date.now();\nconst lastAlertAt = context.get(\"lastAlertAt\");\n\nconst firstAlert = lastAlertAt === undefined || lastAlertAt === null;\n\n// Allow the first alert or a reminder.\nif (firstAlert || now - lastAlertAt >= reminderInterval) {\n    context.set(\"lastAlertAt\", now);\n    return msg;\n}\n\nreturn null;\n","outputs":1,"timeout":0,"noerr":0,"initialize":"","finalize":"","libs":[],"x":250,"y":580,"wires":[["508dca011d8bac73"]]},{"id":"508dca011d8bac73","type":"change","z":"68271b941d8c6e9c","g":"84ccf0f15dc7307f","name":"change to ntfy message ","rules":[{"t":"set","p":"payload","pt":"msg","to":"Bình đã hết nước. Vui lòng bổ sung nước!","tot":"str"}],"action":"","property":"","from":"","to":"","reg":false,"x":450,"y":500,"wires":[["6edebd2218aa9f8c"]]},{"id":"6edebd2218aa9f8c","type":"http request","z":"68271b941d8c6e9c","g":"84ccf0f15dc7307f","name":"ntfy alert","method":"POST","ret":"txt","paytoqs":"ignore","url":"https://ntfy.sh/smawa-thinh","tls":"","persist":false,"proxy":"","insecureHTTPParser":false,"authType":"","senderr":false,"headers":[{"keyType":"Content-Type","keyValue":"","valueType":"text/plain","valueValue":""}],"x":520,"y":600,"wires":[[]]},{"id":"3194a0e0e0d65bee","type":"function","z":"68271b941d8c6e9c","g":"4864853a6cb983c1","name":"Parse Moisture","func":"\nif (typeof msg.payload !== \"string\" || msg.payload.trim() === \"\") {\n    return null;\n}\n\nconst moisture = Number(msg.payload);\n\nif (!Number.isFinite(moisture) || moisture < 0 || moisture > 100) {\n    return null;\n}\n\nmsg.payload = moisture;\nreturn msg;","outputs":1,"timeout":0,"noerr":0,"initialize":"","finalize":"","libs":[],"x":200,"y":320,"wires":[["5278065f32525ccf"]]},{"id":"fe27c8e0cdfcf963","type":"mqtt in","z":"68271b941d8c6e9c","g":"4864853a6cb983c1","name":"","topic":"soil_moisture","qos":"2","datatype":"utf8","broker":"9a4c616cb454de78","nl":false,"rap":true,"rh":0,"inputs":0,"x":130,"y":220,"wires":[["3194a0e0e0d65bee"]]},{"id":"22715c85a3d51446","type":"http request","z":"68271b941d8c6e9c","g":"4864853a6cb983c1","name":"write ThingSpeak","method":"POST","ret":"txt","paytoqs":"ignore","url":"https://api.thingspeak.com/update","tls":"","persist":false,"proxy":"","insecureHTTPParser":false,"authType":"","senderr":false,"headers":[],"x":570,"y":380,"wires":[[]]},{"id":"5278065f32525ccf","type":"function","z":"68271b941d8c6e9c","g":"4864853a6cb983c1","name":"Build Request ","func":"\nconst writeKey = env.get(\"THINGSPEAK_WRITE_API_KEY\");\n\nif (!writeKey) {\n    node.error(\"Missing ThingSpeak Write API Key\");\n    return null;\n}\n\nmsg.headers = {\n    \"Content-Type\": \"application/json\",\n    \"THINGSPEAKAPIKEY\": writeKey\n};\n\nmsg.payload = JSON.stringify({\n    field1: msg.payload\n});\n\nreturn msg;","outputs":1,"timeout":0,"noerr":0,"initialize":"","finalize":"","libs":[],"x":380,"y":220,"wires":[["ae8259d3b9da32f5"]]},{"id":"ae8259d3b9da32f5","type":"function","z":"68271b941d8c6e9c","g":"4864853a6cb983c1","name":"Rate limit ","func":"\nconst interval = 60000; // One minute\nconst now = Date.now();\nconst lastAttemptAt = context.get(\"lastAttemptAt\");\n\nif (lastAttemptAt !== undefined &&\n    now - lastAttemptAt < interval) {\n    return null;\n}\n\ncontext.set(\"lastAttemptAt\", now);\n\nreturn msg;","outputs":1,"timeout":0,"noerr":0,"initialize":"","finalize":"","libs":[],"x":460,"y":300,"wires":[["22715c85a3d51446"]]},{"id":"e973f4c6b3fc304f","type":"function","z":"68271b941d8c6e9c","g":"039d0dea158d1ca6","name":"Save Filters","func":"\nconst allowedTopics = [\"range\", \"startDate\", \"endDate\"];\n\nif (!allowedTopics.includes(msg.topic)) {\n    return null;\n}\n\nif (typeof msg.payload !== \"string\") {\n    return null;\n}\n\n// Load the current filters.\nconst filters = flow.get(\"userFilters\") || {\n    range: \"24h\"\n};\n\n// Update the selected field.\nfilters[msg.topic] = msg.payload.trim();\n\nflow.set(\"userFilters\", filters);\n\nreturn null;","outputs":1,"timeout":0,"noerr":0,"initialize":"","finalize":"","libs":[],"x":370,"y":780,"wires":[[]]},{"id":"d5ef93a8e5a86b6b","type":"function","z":"68271b941d8c6e9c","g":"039d0dea158d1ca6","name":"Build Request","func":"\nconst MAX_CHART_POINTS = 7500;\n\nconst filters = flow.get(\"userFilters\") || {\n    range: \"24h\"\n};\n\nconst channelId = env.get(\"THINGSPEAK_CHANNEL_ID\");\nconst readKey = env.get(\"THINGSPEAK_READ_API_KEY\");\n\nif (!channelId || !readKey) {\n    node.error(\"Missing ThingSpeak channel ID or Read API Key\");\n    return null;\n}\n\nconst DAY_MS = 24 * 60 * 60 * 1000;\n\nlet end = Date.now();\nlet start;\n\n// Determine the requested time range.\nswitch (filters.range) {\n    case \"24h\":\n        start = end - DAY_MS;\n        break;\n\n    case \"7d\":\n        start = end - 7 * DAY_MS;\n        break;\n\n    case \"custom\":\n        if (!filters.startDate || !filters.endDate) {\n            node.warn(\"Please select both start and end dates\");\n            return null;\n        }\n\n        start = Date.parse(\n            filters.startDate + \"T00:00:00+07:00\"\n        );\n\n        end = Date.parse(\n            filters.endDate + \"T23:59:59+07:00\"\n        );\n        break;\n\n    default:\n        node.warn(\"Invalid history range\");\n        return null;\n}\n\nif (\n    !Number.isFinite(start) ||\n    !Number.isFinite(end) ||\n    start > end\n) {\n    node.warn(\"Invalid date range\");\n    return null;\n}\n\n// Format timestamps as UTC for ThingSpeak.\nfunction formatUTC(timestamp) {\n    return new Date(timestamp)\n        .toISOString()\n        .slice(0, 19)\n        .replace(\"T\", \" \");\n}\n\nlet query =\n    \"api_key=\" + encodeURIComponent(readKey) +\n    \"&start=\" + encodeURIComponent(formatUTC(start)) +\n    \"&end=\" + encodeURIComponent(formatUTC(end)) +\n    \"&timezone=Etc%2FUTC\";\n\n// Reduce the number of points for long date ranges.\nconst durationMinutes = (end - start) / 60000;\n\nif (durationMinutes > MAX_CHART_POINTS) {\n    const intervals = [10, 15, 20, 30, 60, 240, 720, 1440];\n\n    const timescale = intervals.find(\n        minutes => Math.ceil(durationMinutes / minutes) <= MAX_CHART_POINTS\n    );\n\n    if (timescale === undefined) {\n        node.warn(\"Please select a shorter date range\");\n        return null;\n    }\n\n    query += \"&timescale=\" + timescale;\n}\n\n// Prepare the GET request.\nmsg.url =\n    \"https://api.thingspeak.com/channels/\" +\n    encodeURIComponent(channelId) +\n    \"/fields/1.json?\" +\n    query;\n\ndelete msg.payload;\n\nreturn msg;","outputs":1,"timeout":0,"noerr":0,"initialize":"","finalize":"","libs":[],"x":280,"y":920,"wires":[["8af6e2e40f2c19b3"]]},{"id":"985f437e87899940","type":"function","z":"68271b941d8c6e9c","g":"039d0dea158d1ca6","name":"Format data ","func":"\n// Check the HTTP response.\nif (msg.statusCode !== 200) {\n    node.error(\"Failed to read ThingSpeak history\");\n    return null;\n}\n\nconst data = msg.payload;\n\nif (!data || !Array.isArray(data.feeds)) {\n    node.error(\"Invalid ThingSpeak response\");\n    return null;\n}\n\nconst points = [];\n\nfor (const feed of data.feeds) {\n    // Ignore missing or empty readings.\n    if (\n        !feed ||\n        typeof feed.field1 !== \"string\" ||\n        feed.field1.trim() === \"\"\n    ) {\n        continue;\n    }\n\n    const timestamp = Date.parse(feed.created_at);\n    const moisture = Number(feed.field1);\n\n    if (\n        !Number.isFinite(timestamp) ||\n        !Number.isFinite(moisture) ||\n        moisture < 0 ||\n        moisture > 100\n    ) {\n        continue;\n    }\n\n    points.push({\n        x: timestamp,\n        y: moisture\n    });\n}\n\n// Sort from oldest to newest.\npoints.sort((a, b) => a.x - b.x);\n\nmsg.topic = \"Độ ẩm đất\";\nmsg.payload = points;\n\nreturn msg;","outputs":1,"timeout":0,"noerr":0,"initialize":"","finalize":"","libs":[],"x":530,"y":960,"wires":[["c08c18459524ca48"]]},{"id":"8af6e2e40f2c19b3","type":"http request","z":"68271b941d8c6e9c","g":"039d0dea158d1ca6","name":"","method":"GET","ret":"obj","paytoqs":"ignore","url":"","tls":"","persist":false,"proxy":"","insecureHTTPParser":false,"authType":"","senderr":false,"headers":[],"x":470,"y":900,"wires":[["985f437e87899940"]]},{"id":"386555c2aa6398a0","type":"mqtt in","z":"68271b941d8c6e9c","g":"9cc16b55a1413458","name":"","topic":"light","qos":"2","datatype":"auto-detect","broker":"9a4c616cb454de78","nl":false,"rap":true,"rh":0,"inputs":0,"x":90,"y":1300,"wires":[["e0fac70de135ebad"]]},{"id":"e0fac70de135ebad","type":"function","z":"68271b941d8c6e9c","g":"9cc16b55a1413458","name":"Parse Light","func":"if (\n    typeof msg.payload !== \"string\" ||\n    msg.payload.trim() === \"\"\n) {\n    return null;\n}\n\nconst light = Number(msg.payload);\n\nif (\n    !Number.isFinite(light) ||\n    light < 0 ||\n    light > 100\n) {\n    return null;\n}\n\nmsg.payload = light;\n\nreturn msg;","outputs":1,"timeout":0,"noerr":0,"initialize":"","finalize":"","libs":[],"x":330,"y":1300,"wires":[["84607a1a65c6fd4a"]]},{"id":"c8e0bc40402bab92","type":"function","z":"68271b941d8c6e9c","g":"6e817d5b6348fe22","name":"Build Buzzer Command","func":"if (typeof msg.payload !== \"string\" ||msg.payload.trim() !== \"BUZZER_ON\")\n{\n    return null;\n}\n\nmsg.payload = \"BUZZER_ON\";\nmsg.retain = false;\n\nreturn msg;","outputs":1,"timeout":0,"noerr":0,"initialize":"","finalize":"","libs":[],"x":370,"y":1060,"wires":[["59c50078a2a793c1"]]},{"id":"59c50078a2a793c1","type":"mqtt out","z":"68271b941d8c6e9c","g":"6e817d5b6348fe22","name":"Send Buzzer Command","topic":"buzzer","qos":"0","retain":"false","respTopic":"","contentType":"","userProps":"","correl":"","expiry":"","broker":"9a4c616cb454de78","x":670,"y":1060,"wires":[]},{"id":"42fdcf2024e1af4f","type":"mqtt in","z":"68271b941d8c6e9c","g":"5b3b6eea24671848","name":"","topic":"soil_moisture","qos":"0","datatype":"auto-detect","broker":"9a4c616cb454de78","nl":false,"rap":true,"rh":0,"inputs":0,"x":110,"y":1180,"wires":[["3269c9f7b65cb49f"]]},{"id":"3269c9f7b65cb49f","type":"function","z":"68271b941d8c6e9c","g":"5b3b6eea24671848","name":"Parse Moisture","func":"if (typeof msg.payload !== \"string\" ||msg.payload.trim() === \"\")\n{\n    return null;\n}\n\nconst moisture = Number(msg.payload);\n\nif (!Number.isFinite(moisture) ||moisture < 0 ||moisture > 100) \n{\n    return null;\n}\n\nmsg.payload = moisture;\n\nreturn msg;","outputs":1,"timeout":0,"noerr":0,"initialize":"","finalize":"","libs":[],"x":360,"y":1180,"wires":[["74f2ba259c2e948b"]]}]
+[
+    {
+        "id": "68271b941d8c6e9c",
+        "type": "tab",
+        "label": "Flow 7",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "84ccf0f15dc7307f",
+        "type": "group",
+        "z": "68271b941d8c6e9c",
+        "name": "NC6",
+        "style": {
+            "label": true
+        },
+        "nodes": [
+            "02eadaf69b633c19",
+            "f72820abdcdc3f0e",
+            "508dca011d8bac73",
+            "6edebd2218aa9f8c"
+        ],
+        "x": 54,
+        "y": 459,
+        "w": 552,
+        "h": 182
+    },
+    {
+        "id": "8090e33168dd99a5",
+        "type": "group",
+        "z": "68271b941d8c6e9c",
+        "name": "CB1",
+        "style": {
+            "label": true
+        },
+        "nodes": [
+            "8a9a8b788efb2138",
+            "7531f65bc4c0057d",
+            "8757896f056388f8"
+        ],
+        "x": 34,
+        "y": 39,
+        "w": 612,
+        "h": 82
+    },
+    {
+        "id": "4864853a6cb983c1",
+        "type": "group",
+        "z": "68271b941d8c6e9c",
+        "name": "NC4",
+        "style": {
+            "label": true
+        },
+        "nodes": [
+            "5278065f32525ccf",
+            "3194a0e0e0d65bee",
+            "fe27c8e0cdfcf963",
+            "22715c85a3d51446",
+            "ae8259d3b9da32f5"
+        ],
+        "x": 34,
+        "y": 179,
+        "w": 652,
+        "h": 242
+    },
+    {
+        "id": "039d0dea158d1ca6",
+        "type": "group",
+        "z": "68271b941d8c6e9c",
+        "name": "NC5",
+        "style": {
+            "label": true
+        },
+        "nodes": [
+            "c08c18459524ca48",
+            "6c85f1e8dfe4ad26",
+            "6e7f02472fc0750e",
+            "614e4e7d1e4d98bc",
+            "0a95be65d13c6721",
+            "e973f4c6b3fc304f",
+            "d5ef93a8e5a86b6b",
+            "985f437e87899940",
+            "8af6e2e40f2c19b3"
+        ],
+        "x": 14,
+        "y": 679,
+        "w": 832,
+        "h": 322
+    },
+    {
+        "id": "9cc16b55a1413458",
+        "type": "group",
+        "z": "68271b941d8c6e9c",
+        "name": "NC2",
+        "style": {
+            "label": true
+        },
+        "nodes": [
+            "386555c2aa6398a0",
+            "e0fac70de135ebad",
+            "84607a1a65c6fd4a"
+        ],
+        "x": 14,
+        "y": 1259,
+        "w": 672,
+        "h": 82
+    },
+    {
+        "id": "6e817d5b6348fe22",
+        "type": "group",
+        "z": "68271b941d8c6e9c",
+        "name": "CB2",
+        "style": {
+            "label": true
+        },
+        "nodes": [
+            "a0b68a9327bab5e2",
+            "c8e0bc40402bab92",
+            "59c50078a2a793c1"
+        ],
+        "x": 14,
+        "y": 1019,
+        "w": 792,
+        "h": 82
+    },
+    {
+        "id": "5b3b6eea24671848",
+        "type": "group",
+        "z": "68271b941d8c6e9c",
+        "name": "NC1",
+        "style": {
+            "label": true
+        },
+        "nodes": [
+            "74f2ba259c2e948b",
+            "42fdcf2024e1af4f",
+            "3269c9f7b65cb49f"
+        ],
+        "x": 14,
+        "y": 1139,
+        "w": 672,
+        "h": 82
+    },
+    {
+        "id": "72015a79a30c3b04",
+        "type": "junction",
+        "z": "68271b941d8c6e9c",
+        "x": 560,
+        "y": 1640,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "253e6d2f122b87fc",
+        "type": "ui-base",
+        "name": "My Dashboard",
+        "path": "/dashboard",
+        "appIcon": "",
+        "includeClientData": true,
+        "acceptsClientConfig": [
+            "ui-notification",
+            "ui-control"
+        ],
+        "showPathInSidebar": false,
+        "headerContent": "page",
+        "navigationStyle": "default",
+        "titleBarStyle": "default",
+        "showReconnectNotification": true,
+        "notificationDisplayTime": 1,
+        "showDisconnectNotification": true,
+        "allowInstall": false
+    },
+    {
+        "id": "3bc266eb9eee3ca7",
+        "type": "ui-theme",
+        "name": "Default Theme",
+        "colors": {
+            "surface": "#fcfcfd",
+            "primary": "#0d74ce",
+            "bgPage": "#f9f9fb",
+            "groupBg": "#ffffff",
+            "groupOutline": "#d9d9e0"
+        },
+        "sizes": {
+            "density": "default",
+            "pagePadding": "12px",
+            "groupGap": "12px",
+            "groupBorderRadius": "4px",
+            "widgetGap": "12px"
+        }
+    },
+    {
+        "id": "621d8bc617924400",
+        "type": "ui-theme",
+        "name": "Irrigation Light Teal",
+        "colors": {
+            "surface": "#ffffff",
+            "primary": "#007e85",
+            "bgPage": "#eef3f7",
+            "groupBg": "#ffffff",
+            "groupOutline": "#e2e8ee"
+        },
+        "sizes": {
+            "density": "default",
+            "pagePadding": "16px",
+            "groupGap": "12px",
+            "groupBorderRadius": "14px",
+            "widgetGap": "12px"
+        }
+    },
+    {
+        "id": "b3f438a624ad47ee",
+        "type": "ui-theme",
+        "name": "Smawa",
+        "colors": {
+            "surface": "#008c95",
+            "primary": "#009688",
+            "bgPage": "#f1f5f9",
+            "groupBg": "#ffffff",
+            "groupOutline": "#d8e0e8"
+        },
+        "sizes": {
+            "density": "default",
+            "pagePadding": "12px",
+            "groupGap": "12px",
+            "groupBorderRadius": "4px",
+            "widgetGap": "12px"
+        }
+    },
+    {
+        "id": "231d40ee86b8ef99",
+        "type": "ui-page",
+        "name": "Home",
+        "ui": "253e6d2f122b87fc",
+        "path": "/home",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "b3f438a624ad47ee",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "tabs": [],
+        "order": 1,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "2ea8069f821aa65d",
+        "type": "ui-page",
+        "name": "Chart",
+        "ui": "253e6d2f122b87fc",
+        "path": "/chart",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "b3f438a624ad47ee",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "tabs": [],
+        "order": 2,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "fdf51e404fea0921",
+        "type": "ui-page",
+        "name": "Configuration",
+        "ui": "253e6d2f122b87fc",
+        "path": "/configuration ",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "b3f438a624ad47ee",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "tabs": [],
+        "order": 3,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "cfe8a702405570d6",
+        "type": "ui-page",
+        "name": "Sign-in",
+        "ui": "253e6d2f122b87fc",
+        "path": "/sign-in",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "b3f438a624ad47ee",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "tabs": [],
+        "order": 4,
+        "className": "",
+        "visible": "false",
+        "disabled": "false"
+    },
+    {
+        "id": "9c80eaad26de392d",
+        "type": "ui-page",
+        "name": "Sign-up",
+        "ui": "253e6d2f122b87fc",
+        "path": "/sign-up",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "b3f438a624ad47ee",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "tabs": [],
+        "order": 5,
+        "className": "",
+        "visible": "false",
+        "disabled": "false"
+    },
+    {
+        "id": "e2935a01174e093b",
+        "type": "ui-group",
+        "name": "Sensors",
+        "page": "231d40ee86b8ef99",
+        "width": "12",
+        "height": 1,
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default",
+        "keepLoaded": false,
+        "tab": ""
+    },
+    {
+        "id": "4f8589fc78764988",
+        "type": "ui-group",
+        "name": "Control",
+        "page": "231d40ee86b8ef99",
+        "width": 6,
+        "height": 1,
+        "order": 2,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default",
+        "keepLoaded": false,
+        "tab": ""
+    },
+    {
+        "id": "e708e7299527ae86",
+        "type": "ui-group",
+        "name": "History ",
+        "page": "2ea8069f821aa65d",
+        "width": "12",
+        "height": 1,
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default",
+        "keepLoaded": false,
+        "tab": ""
+    },
+    {
+        "id": "24e0d09791531dad",
+        "type": "ui-group",
+        "name": "Config ",
+        "page": "fdf51e404fea0921",
+        "width": "12",
+        "height": 1,
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default",
+        "keepLoaded": false,
+        "tab": ""
+    },
+    {
+        "id": "9d29c23c70fb67a2",
+        "type": "ui-group",
+        "name": "sign-in",
+        "page": "cfe8a702405570d6",
+        "width": 6,
+        "height": 1,
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default",
+        "keepLoaded": false,
+        "tab": ""
+    },
+    {
+        "id": "f684228572a7c878",
+        "type": "ui-group",
+        "name": "sign-up ",
+        "page": "9c80eaad26de392d",
+        "width": 6,
+        "height": 1,
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default",
+        "keepLoaded": false,
+        "tab": ""
+    },
+    {
+        "id": "9a4c616cb454de78",
+        "type": "mqtt-broker",
+        "name": "MQTT-Smawa",
+        "broker": "localhost",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "74f2ba259c2e948b",
+        "type": "ui-gauge",
+        "z": "68271b941d8c6e9c",
+        "g": "5b3b6eea24671848",
+        "name": "Soil-Moisture ",
+        "group": "e2935a01174e093b",
+        "order": 1,
+        "value": "payload",
+        "valueType": "msg",
+        "width": "3",
+        "height": "3",
+        "gtype": "gauge-half",
+        "gstyle": "rounded",
+        "title": "Độ ẩm đất ",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "%",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "100",
+                "color": "#5cd65c",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "25",
+                "color": "#ffc800",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "0",
+                "color": "#ea5353",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": 0,
+        "max": "100",
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 590,
+        "y": 1180,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "84607a1a65c6fd4a",
+        "type": "ui-gauge",
+        "z": "68271b941d8c6e9c",
+        "g": "9cc16b55a1413458",
+        "name": "Luminous-intensity",
+        "group": "e2935a01174e093b",
+        "order": 3,
+        "value": "payload",
+        "valueType": "msg",
+        "width": "3",
+        "height": "3",
+        "gtype": "gauge-half",
+        "gstyle": "rounded",
+        "title": "Cường độ sáng ",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "%",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "70",
+                "color": "#5cd65c",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "30",
+                "color": "#ffc800",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "0",
+                "color": "#ea5353",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": 0,
+        "max": "100",
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 570,
+        "y": 1300,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "8a9a8b788efb2138",
+        "type": "ui-gauge",
+        "z": "68271b941d8c6e9c",
+        "g": "8090e33168dd99a5",
+        "name": "Temperature ",
+        "group": "e2935a01174e093b",
+        "order": 2,
+        "value": "payload",
+        "valueType": "msg",
+        "width": "3",
+        "height": "3",
+        "gtype": "gauge-half",
+        "gstyle": "rounded",
+        "title": "Nhiệt độ không khí ",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "°C",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#0729cf",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "25",
+                "color": "#ffc800",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "50",
+                "color": "#ea5353",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": 0,
+        "max": "50",
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 550,
+        "y": 80,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "a0b68a9327bab5e2",
+        "type": "ui-button",
+        "z": "68271b941d8c6e9c",
+        "g": "6e817d5b6348fe22",
+        "group": "4f8589fc78764988",
+        "name": "Buzzer-button",
+        "label": "Bật còi",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "emulateClick": false,
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "iconPosition": "left",
+        "payload": "BUZZER_ON",
+        "payloadType": "str",
+        "topic": "topic",
+        "topicType": "msg",
+        "buttonColor": "",
+        "textColor": "",
+        "iconColor": "",
+        "enableClick": true,
+        "enablePointerdown": false,
+        "pointerdownPayload": "",
+        "pointerdownPayloadType": "str",
+        "enablePointerup": false,
+        "pointerupPayload": "",
+        "pointerupPayloadType": "str",
+        "x": 120,
+        "y": 1060,
+        "wires": [
+            [
+                "c8e0bc40402bab92"
+            ]
+        ]
+    },
+    {
+        "id": "c08c18459524ca48",
+        "type": "ui-chart",
+        "z": "68271b941d8c6e9c",
+        "g": "039d0dea158d1ca6",
+        "group": "e708e7299527ae86",
+        "name": "",
+        "label": "Độ ẩm đất theo thời gian",
+        "order": 5,
+        "chartType": "line",
+        "category": "topic",
+        "categoryType": "msg",
+        "xAxisLabel": "Thời gian",
+        "xAxisProperty": "x",
+        "xAxisPropertyType": "property",
+        "xAxisType": "time",
+        "xAxisFormat": "{dd}/{MM} {HH}:{mm}",
+        "xAxisFormatType": "custom",
+        "xmin": "",
+        "xmax": "",
+        "yAxisLabel": "%",
+        "yAxisProperty": "y",
+        "yAxisPropertyType": "property",
+        "ymin": "0",
+        "ymax": "100",
+        "bins": 10,
+        "action": "replace",
+        "stackSeries": false,
+        "pointShape": "circle",
+        "pointRadius": 4,
+        "showLegend": true,
+        "removeOlder": "0",
+        "removeOlderUnit": "3600",
+        "removeOlderPoints": "",
+        "colors": [
+            "#0095ff",
+            "#ff0000",
+            "#ff7f0e",
+            "#2ca02c",
+            "#a347e1",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "textColor": [
+            "#666666"
+        ],
+        "textColorDefault": true,
+        "gridColor": [
+            "#e5e5e5"
+        ],
+        "gridColorDefault": true,
+        "width": 6,
+        "height": 8,
+        "className": "",
+        "interpolation": "linear",
+        "x": 710,
+        "y": 860,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "6c85f1e8dfe4ad26",
+        "type": "ui-dropdown",
+        "z": "68271b941d8c6e9c",
+        "g": "039d0dea158d1ca6",
+        "group": "e708e7299527ae86",
+        "name": "",
+        "label": "",
+        "tooltip": "",
+        "order": 4,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "multiple": false,
+        "chips": false,
+        "clearable": false,
+        "options": [
+            {
+                "label": "24 giờ ",
+                "value": "24h",
+                "type": "str"
+            },
+            {
+                "label": "7 ngày ",
+                "value": "7d",
+                "type": "str"
+            },
+            {
+                "label": "Tùy chọn ",
+                "value": "custom",
+                "type": "str"
+            }
+        ],
+        "payload": "",
+        "topic": "range",
+        "topicType": "str",
+        "className": "",
+        "typeIsComboBox": true,
+        "msgTrigger": "onChange",
+        "x": 160,
+        "y": 720,
+        "wires": [
+            [
+                "e973f4c6b3fc304f"
+            ]
+        ]
+    },
+    {
+        "id": "6e7f02472fc0750e",
+        "type": "ui-text-input",
+        "z": "68271b941d8c6e9c",
+        "g": "039d0dea158d1ca6",
+        "group": "e708e7299527ae86",
+        "name": "",
+        "label": "Từ ngày ",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "topic": "startDate",
+        "topicType": "str",
+        "mode": "date",
+        "tooltip": "",
+        "delay": 300,
+        "passthru": true,
+        "sendOnDelay": false,
+        "sendOnBlur": true,
+        "sendOnEnter": true,
+        "className": "",
+        "clearable": false,
+        "sendOnClear": false,
+        "icon": "",
+        "iconPosition": "left",
+        "iconInnerPosition": "inside",
+        "x": 160,
+        "y": 780,
+        "wires": [
+            [
+                "e973f4c6b3fc304f"
+            ]
+        ]
+    },
+    {
+        "id": "614e4e7d1e4d98bc",
+        "type": "ui-text-input",
+        "z": "68271b941d8c6e9c",
+        "g": "039d0dea158d1ca6",
+        "group": "e708e7299527ae86",
+        "name": "",
+        "label": "Đến ngày ",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "topic": "endDate",
+        "topicType": "str",
+        "mode": "date",
+        "tooltip": "",
+        "delay": 300,
+        "passthru": true,
+        "sendOnDelay": false,
+        "sendOnBlur": true,
+        "sendOnEnter": true,
+        "className": "",
+        "clearable": false,
+        "sendOnClear": false,
+        "icon": "",
+        "iconPosition": "left",
+        "iconInnerPosition": "inside",
+        "x": 160,
+        "y": 840,
+        "wires": [
+            [
+                "e973f4c6b3fc304f"
+            ]
+        ]
+    },
+    {
+        "id": "0a95be65d13c6721",
+        "type": "ui-button",
+        "z": "68271b941d8c6e9c",
+        "g": "039d0dea158d1ca6",
+        "group": "e708e7299527ae86",
+        "name": "",
+        "label": "Xem biểu đồ ",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "emulateClick": false,
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "iconPosition": "left",
+        "payload": "",
+        "payloadType": "str",
+        "topic": "topic",
+        "topicType": "msg",
+        "buttonColor": "",
+        "textColor": "",
+        "iconColor": "",
+        "enableClick": true,
+        "enablePointerdown": false,
+        "pointerdownPayload": "",
+        "pointerdownPayloadType": "str",
+        "enablePointerup": false,
+        "pointerupPayload": "",
+        "pointerupPayloadType": "str",
+        "x": 110,
+        "y": 960,
+        "wires": [
+            [
+                "d5ef93a8e5a86b6b"
+            ]
+        ]
+    },
+    {
+        "id": "27e2a9a3f00bf771",
+        "type": "ui-button",
+        "z": "68271b941d8c6e9c",
+        "group": "24e0d09791531dad",
+        "name": "",
+        "label": "Lưu Cấu hình ",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "emulateClick": false,
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "iconPosition": "left",
+        "payload": "SAVE_CONFIG ",
+        "payloadType": "str",
+        "topic": "topic",
+        "topicType": "msg",
+        "buttonColor": "",
+        "textColor": "",
+        "iconColor": "",
+        "enableClick": true,
+        "enablePointerdown": false,
+        "pointerdownPayload": "",
+        "pointerdownPayloadType": "str",
+        "enablePointerup": false,
+        "pointerupPayload": "",
+        "pointerupPayloadType": "str",
+        "x": 520,
+        "y": 1440,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "1ca3b22b622083aa",
+        "type": "ui-form",
+        "z": "68271b941d8c6e9c",
+        "name": "",
+        "group": "9d29c23c70fb67a2",
+        "label": "Đăng nhập ",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "options": [
+            {
+                "label": "Username ",
+                "key": "username ",
+                "type": "text",
+                "required": true,
+                "rows": null
+            },
+            {
+                "label": "Password ",
+                "key": "password",
+                "type": "password",
+                "required": true,
+                "rows": null
+            }
+        ],
+        "formValue": {
+            "username ": "",
+            "password": ""
+        },
+        "payload": "",
+        "submit": "Đăng nhập ",
+        "cancel": "",
+        "resetOnSubmit": true,
+        "topic": "topic",
+        "topicType": "msg",
+        "splitLayout": "",
+        "className": "",
+        "passthru": false,
+        "dropdownOptions": [],
+        "x": 190,
+        "y": 1380,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "4d274b8286fb0e48",
+        "type": "ui-button",
+        "z": "68271b941d8c6e9c",
+        "group": "9d29c23c70fb67a2",
+        "name": "",
+        "label": "Chưa có account? Đăng ký ",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "emulateClick": false,
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "iconPosition": "left",
+        "payload": "",
+        "payloadType": "str",
+        "topic": "topic",
+        "topicType": "msg",
+        "buttonColor": "",
+        "textColor": "",
+        "iconColor": "",
+        "enableClick": true,
+        "enablePointerdown": false,
+        "pointerdownPayload": "",
+        "pointerdownPayloadType": "str",
+        "enablePointerup": false,
+        "pointerupPayload": "",
+        "pointerupPayloadType": "str",
+        "x": 240,
+        "y": 1440,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "1eeccdbaae9f58f8",
+        "type": "ui-form",
+        "z": "68271b941d8c6e9c",
+        "name": "",
+        "group": "f684228572a7c878",
+        "label": "Đăng ký ",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "options": [
+            {
+                "label": "Username ",
+                "key": "username ",
+                "type": "text",
+                "required": true,
+                "rows": null
+            },
+            {
+                "label": "Password ",
+                "key": "password",
+                "type": "password",
+                "required": true,
+                "rows": null
+            },
+            {
+                "label": "Confirm Password ",
+                "key": "confirm_password ",
+                "type": "password",
+                "required": true,
+                "rows": null
+            }
+        ],
+        "formValue": {
+            "username ": "",
+            "password": "",
+            "confirm_password ": ""
+        },
+        "payload": "",
+        "submit": "Đăng nhập ",
+        "cancel": "",
+        "resetOnSubmit": true,
+        "topic": "topic",
+        "topicType": "msg",
+        "splitLayout": "",
+        "className": "",
+        "passthru": false,
+        "dropdownOptions": [],
+        "x": 220,
+        "y": 1520,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "db1794736a386be7",
+        "type": "ui-button",
+        "z": "68271b941d8c6e9c",
+        "group": "f684228572a7c878",
+        "name": "",
+        "label": "Đã có account? Đăng nhập ",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "emulateClick": false,
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "iconPosition": "left",
+        "payload": "",
+        "payloadType": "str",
+        "topic": "topic",
+        "topicType": "msg",
+        "buttonColor": "",
+        "textColor": "",
+        "iconColor": "",
+        "enableClick": true,
+        "enablePointerdown": false,
+        "pointerdownPayload": "",
+        "pointerdownPayloadType": "str",
+        "enablePointerup": false,
+        "pointerupPayload": "",
+        "pointerupPayloadType": "str",
+        "x": 280,
+        "y": 1580,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "7531f65bc4c0057d",
+        "type": "mqtt in",
+        "z": "68271b941d8c6e9c",
+        "g": "8090e33168dd99a5",
+        "name": "",
+        "topic": "temperature",
+        "qos": "2",
+        "datatype": "utf8",
+        "broker": "9a4c616cb454de78",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 130,
+        "y": 80,
+        "wires": [
+            [
+                "8757896f056388f8"
+            ]
+        ]
+    },
+    {
+        "id": "8757896f056388f8",
+        "type": "function",
+        "z": "68271b941d8c6e9c",
+        "g": "8090e33168dd99a5",
+        "name": "Parse Temperature",
+        "func": "if (typeof msg.payload !== \"string\" || msg.payload.trim() === \"\") {\n    return null;\n}\n\nconst temperature = Number(msg.payload);\n\nif (!Number.isFinite(temperature)) {\n    return null;\n}\n\nmsg.payload = temperature;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 310,
+        "y": 80,
+        "wires": [
+            [
+                "8a9a8b788efb2138"
+            ]
+        ]
+    },
+    {
+        "id": "02eadaf69b633c19",
+        "type": "mqtt in",
+        "z": "68271b941d8c6e9c",
+        "g": "84ccf0f15dc7307f",
+        "name": "",
+        "topic": "water_level",
+        "qos": "2",
+        "datatype": "utf8",
+        "broker": "9a4c616cb454de78",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 150,
+        "y": 520,
+        "wires": [
+            [
+                "f72820abdcdc3f0e"
+            ]
+        ]
+    },
+    {
+        "id": "f72820abdcdc3f0e",
+        "type": "function",
+        "z": "68271b941d8c6e9c",
+        "g": "84ccf0f15dc7307f",
+        "name": "water level decision ",
+        "func": "const state = msg.payload;\nconst reminderInterval = 300000; // 5 minutes\n\n// Reset the alert when water is available.\nif (state === \"OK\") {\n    context.set(\"lastAlertAt\", null);\n    return null;\n}\n\n// Ignore invalid states.\nif (state !== \"LOW\") {\n    return null;\n}\n\nconst now = Date.now();\nconst lastAlertAt = context.get(\"lastAlertAt\");\n\nconst firstAlert = lastAlertAt === undefined || lastAlertAt === null;\n\n// Allow the first alert or a reminder.\nif (firstAlert || now - lastAlertAt >= reminderInterval) {\n    context.set(\"lastAlertAt\", now);\n    return msg;\n}\n\nreturn null;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 250,
+        "y": 580,
+        "wires": [
+            [
+                "508dca011d8bac73"
+            ]
+        ]
+    },
+    {
+        "id": "508dca011d8bac73",
+        "type": "change",
+        "z": "68271b941d8c6e9c",
+        "g": "84ccf0f15dc7307f",
+        "name": "change to ntfy message ",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "Bình đã hết nước. Vui lòng bổ sung nước!",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 450,
+        "y": 500,
+        "wires": [
+            [
+                "6edebd2218aa9f8c"
+            ]
+        ]
+    },
+    {
+        "id": "6edebd2218aa9f8c",
+        "type": "http request",
+        "z": "68271b941d8c6e9c",
+        "g": "84ccf0f15dc7307f",
+        "name": "ntfy alert",
+        "method": "POST",
+        "ret": "txt",
+        "paytoqs": "ignore",
+        "url": "https://ntfy.sh/smawa-thinh",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [
+            {
+                "keyType": "Content-Type",
+                "keyValue": "",
+                "valueType": "text/plain",
+                "valueValue": ""
+            }
+        ],
+        "x": 520,
+        "y": 600,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "3194a0e0e0d65bee",
+        "type": "function",
+        "z": "68271b941d8c6e9c",
+        "g": "4864853a6cb983c1",
+        "name": "Parse Moisture",
+        "func": "\nif (typeof msg.payload !== \"string\" || msg.payload.trim() === \"\") {\n    return null;\n}\n\nconst moisture = Number(msg.payload);\n\nif (!Number.isFinite(moisture) || moisture < 0 || moisture > 100) {\n    return null;\n}\n\nmsg.payload = moisture;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 200,
+        "y": 320,
+        "wires": [
+            [
+                "5278065f32525ccf"
+            ]
+        ]
+    },
+    {
+        "id": "fe27c8e0cdfcf963",
+        "type": "mqtt in",
+        "z": "68271b941d8c6e9c",
+        "g": "4864853a6cb983c1",
+        "name": "",
+        "topic": "soil_moisture",
+        "qos": "2",
+        "datatype": "utf8",
+        "broker": "9a4c616cb454de78",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 130,
+        "y": 220,
+        "wires": [
+            [
+                "3194a0e0e0d65bee"
+            ]
+        ]
+    },
+    {
+        "id": "22715c85a3d51446",
+        "type": "http request",
+        "z": "68271b941d8c6e9c",
+        "g": "4864853a6cb983c1",
+        "name": "write ThingSpeak",
+        "method": "POST",
+        "ret": "txt",
+        "paytoqs": "ignore",
+        "url": "https://api.thingspeak.com/update",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [],
+        "x": 570,
+        "y": 380,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "5278065f32525ccf",
+        "type": "function",
+        "z": "68271b941d8c6e9c",
+        "g": "4864853a6cb983c1",
+        "name": "Build Request ",
+        "func": "\nconst writeKey = env.get(\"THINGSPEAK_WRITE_API_KEY\");\n\nif (!writeKey) {\n    node.error(\"Missing ThingSpeak Write API Key\");\n    return null;\n}\n\nmsg.headers = {\n    \"Content-Type\": \"application/json\",\n    \"THINGSPEAKAPIKEY\": writeKey\n};\n\nmsg.payload = JSON.stringify({\n    field1: msg.payload\n});\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 380,
+        "y": 220,
+        "wires": [
+            [
+                "ae8259d3b9da32f5"
+            ]
+        ]
+    },
+    {
+        "id": "ae8259d3b9da32f5",
+        "type": "function",
+        "z": "68271b941d8c6e9c",
+        "g": "4864853a6cb983c1",
+        "name": "Rate limit ",
+        "func": "\nconst interval = 60000; // One minute\nconst now = Date.now();\nconst lastAttemptAt = context.get(\"lastAttemptAt\");\n\nif (lastAttemptAt !== undefined &&\n    now - lastAttemptAt < interval) {\n    return null;\n}\n\ncontext.set(\"lastAttemptAt\", now);\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 460,
+        "y": 300,
+        "wires": [
+            [
+                "22715c85a3d51446"
+            ]
+        ]
+    },
+    {
+        "id": "e973f4c6b3fc304f",
+        "type": "function",
+        "z": "68271b941d8c6e9c",
+        "g": "039d0dea158d1ca6",
+        "name": "Save Filters",
+        "func": "\nconst allowedTopics = [\"range\", \"startDate\", \"endDate\"];\n\nif (!allowedTopics.includes(msg.topic)) {\n    return null;\n}\n\nif (typeof msg.payload !== \"string\") {\n    return null;\n}\n\n// Load the current filters.\nconst filters = flow.get(\"userFilters\") || {\n    range: \"24h\"\n};\n\n// Update the selected field.\nfilters[msg.topic] = msg.payload.trim();\n\nflow.set(\"userFilters\", filters);\n\nreturn null;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 370,
+        "y": 780,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "d5ef93a8e5a86b6b",
+        "type": "function",
+        "z": "68271b941d8c6e9c",
+        "g": "039d0dea158d1ca6",
+        "name": "Build Request",
+        "func": "\nconst MAX_CHART_POINTS = 7500;\n\nconst filters = flow.get(\"userFilters\") || {\n    range: \"24h\"\n};\n\nconst channelId = env.get(\"THINGSPEAK_CHANNEL_ID\");\nconst readKey = env.get(\"THINGSPEAK_READ_API_KEY\");\n\nif (!channelId || !readKey) {\n    node.error(\"Missing ThingSpeak channel ID or Read API Key\");\n    return null;\n}\n\nconst DAY_MS = 24 * 60 * 60 * 1000;\n\nlet end = Date.now();\nlet start;\n\n// Determine the requested time range.\nswitch (filters.range) {\n    case \"24h\":\n        start = end - DAY_MS;\n        break;\n\n    case \"7d\":\n        start = end - 7 * DAY_MS;\n        break;\n\n    case \"custom\":\n        if (!filters.startDate || !filters.endDate) {\n            node.warn(\"Please select both start and end dates\");\n            return null;\n        }\n\n        start = Date.parse(\n            filters.startDate + \"T00:00:00+07:00\"\n        );\n\n        end = Date.parse(\n            filters.endDate + \"T23:59:59+07:00\"\n        );\n        break;\n\n    default:\n        node.warn(\"Invalid history range\");\n        return null;\n}\n\nif (\n    !Number.isFinite(start) ||\n    !Number.isFinite(end) ||\n    start > end\n) {\n    node.warn(\"Invalid date range\");\n    return null;\n}\n\n// Format timestamps as UTC for ThingSpeak.\nfunction formatUTC(timestamp) {\n    return new Date(timestamp)\n        .toISOString()\n        .slice(0, 19)\n        .replace(\"T\", \" \");\n}\n\nlet query =\n    \"api_key=\" + encodeURIComponent(readKey) +\n    \"&start=\" + encodeURIComponent(formatUTC(start)) +\n    \"&end=\" + encodeURIComponent(formatUTC(end)) +\n    \"&timezone=Etc%2FUTC\";\n\n// Reduce the number of points for long date ranges.\nconst durationMinutes = (end - start) / 60000;\n\nif (durationMinutes > MAX_CHART_POINTS) {\n    const intervals = [10, 15, 20, 30, 60, 240, 720, 1440];\n\n    const timescale = intervals.find(\n        minutes => Math.ceil(durationMinutes / minutes) <= MAX_CHART_POINTS\n    );\n\n    if (timescale === undefined) {\n        node.warn(\"Please select a shorter date range\");\n        return null;\n    }\n\n    query += \"&timescale=\" + timescale;\n}\n\n// Prepare the GET request.\nmsg.url =\n    \"https://api.thingspeak.com/channels/\" +\n    encodeURIComponent(channelId) +\n    \"/fields/1.json?\" +\n    query;\n\ndelete msg.payload;\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 280,
+        "y": 920,
+        "wires": [
+            [
+                "8af6e2e40f2c19b3"
+            ]
+        ]
+    },
+    {
+        "id": "985f437e87899940",
+        "type": "function",
+        "z": "68271b941d8c6e9c",
+        "g": "039d0dea158d1ca6",
+        "name": "Format data ",
+        "func": "\n// Check the HTTP response.\nif (msg.statusCode !== 200) {\n    node.error(\"Failed to read ThingSpeak history\");\n    return null;\n}\n\nconst data = msg.payload;\n\nif (!data || !Array.isArray(data.feeds)) {\n    node.error(\"Invalid ThingSpeak response\");\n    return null;\n}\n\nconst points = [];\n\nfor (const feed of data.feeds) {\n    // Ignore missing or empty readings.\n    if (\n        !feed ||\n        typeof feed.field1 !== \"string\" ||\n        feed.field1.trim() === \"\"\n    ) {\n        continue;\n    }\n\n    const timestamp = Date.parse(feed.created_at);\n    const moisture = Number(feed.field1);\n\n    if (\n        !Number.isFinite(timestamp) ||\n        !Number.isFinite(moisture) ||\n        moisture < 0 ||\n        moisture > 100\n    ) {\n        continue;\n    }\n\n    points.push({\n        x: timestamp,\n        y: moisture\n    });\n}\n\n// Sort from oldest to newest.\npoints.sort((a, b) => a.x - b.x);\n\nmsg.topic = \"Độ ẩm đất\";\nmsg.payload = points;\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 530,
+        "y": 960,
+        "wires": [
+            [
+                "c08c18459524ca48"
+            ]
+        ]
+    },
+    {
+        "id": "8af6e2e40f2c19b3",
+        "type": "http request",
+        "z": "68271b941d8c6e9c",
+        "g": "039d0dea158d1ca6",
+        "name": "",
+        "method": "GET",
+        "ret": "obj",
+        "paytoqs": "ignore",
+        "url": "",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [],
+        "x": 470,
+        "y": 900,
+        "wires": [
+            [
+                "985f437e87899940"
+            ]
+        ]
+    },
+    {
+        "id": "386555c2aa6398a0",
+        "type": "mqtt in",
+        "z": "68271b941d8c6e9c",
+        "g": "9cc16b55a1413458",
+        "name": "",
+        "topic": "light",
+        "qos": "2",
+        "datatype": "utf8",
+        "broker": "9a4c616cb454de78",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 90,
+        "y": 1300,
+        "wires": [
+            [
+                "e0fac70de135ebad"
+            ]
+        ]
+    },
+    {
+        "id": "e0fac70de135ebad",
+        "type": "function",
+        "z": "68271b941d8c6e9c",
+        "g": "9cc16b55a1413458",
+        "name": "Parse Light",
+        "func": "if (\n    typeof msg.payload !== \"string\" ||\n    msg.payload.trim() === \"\"\n) {\n    return null;\n}\n\nconst light = Number(msg.payload);\n\nif (\n    !Number.isFinite(light) ||\n    light < 0 ||\n    light > 100\n) {\n    return null;\n}\n\nmsg.payload = light;\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 330,
+        "y": 1300,
+        "wires": [
+            [
+                "84607a1a65c6fd4a"
+            ]
+        ]
+    },
+    {
+        "id": "c8e0bc40402bab92",
+        "type": "function",
+        "z": "68271b941d8c6e9c",
+        "g": "6e817d5b6348fe22",
+        "name": "Build Buzzer Command",
+        "func": "if (typeof msg.payload !== \"string\" ||msg.payload.trim() !== \"BUZZER_ON\")\n{\n    return null;\n}\n\nmsg.payload = \"BUZZER_ON\";\nmsg.retain = false;\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 370,
+        "y": 1060,
+        "wires": [
+            [
+                "59c50078a2a793c1"
+            ]
+        ]
+    },
+    {
+        "id": "59c50078a2a793c1",
+        "type": "mqtt out",
+        "z": "68271b941d8c6e9c",
+        "g": "6e817d5b6348fe22",
+        "name": "Send Buzzer Command",
+        "topic": "buzzer",
+        "qos": "0",
+        "retain": "false",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "9a4c616cb454de78",
+        "x": 670,
+        "y": 1060,
+        "wires": []
+    },
+    {
+        "id": "42fdcf2024e1af4f",
+        "type": "mqtt in",
+        "z": "68271b941d8c6e9c",
+        "g": "5b3b6eea24671848",
+        "name": "",
+        "topic": "soil_moisture",
+        "qos": "0",
+        "datatype": "utf8",
+        "broker": "9a4c616cb454de78",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 110,
+        "y": 1180,
+        "wires": [
+            [
+                "3269c9f7b65cb49f"
+            ]
+        ]
+    },
+    {
+        "id": "3269c9f7b65cb49f",
+        "type": "function",
+        "z": "68271b941d8c6e9c",
+        "g": "5b3b6eea24671848",
+        "name": "Parse Moisture",
+        "func": "if (typeof msg.payload !== \"string\" ||msg.payload.trim() === \"\")\n{\n    return null;\n}\n\nconst moisture = Number(msg.payload);\n\nif (!Number.isFinite(moisture) ||moisture < 0 ||moisture > 100) \n{\n    return null;\n}\n\nmsg.payload = moisture;\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 360,
+        "y": 1180,
+        "wires": [
+            [
+                "74f2ba259c2e948b"
+            ]
+        ]
+    }
+]
