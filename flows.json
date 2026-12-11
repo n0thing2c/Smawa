@@ -81,12 +81,13 @@
             "e973f4c6b3fc304f",
             "d5ef93a8e5a86b6b",
             "985f437e87899940",
-            "8af6e2e40f2c19b3"
+            "8af6e2e40f2c19b3",
+            "ad43b862178e6a7f"
         ],
         "x": 14,
         "y": 679,
-        "w": 832,
-        "h": 322
+        "w": 852,
+        "h": 342
     },
     {
         "id": "9cc16b55a1413458",
@@ -803,8 +804,8 @@
         "height": 8,
         "className": "",
         "interpolation": "linear",
-        "x": 710,
-        "y": 860,
+        "x": 730,
+        "y": 840,
         "wires": [
             []
         ]
@@ -1451,19 +1452,19 @@
         "type": "function",
         "z": "68271b941d8c6e9c",
         "g": "039d0dea158d1ca6",
-        "name": "Build Request",
-        "func": "\nconst MAX_CHART_POINTS = 7500;\n\nconst filters = flow.get(\"userFilters\") || {\n    range: \"24h\"\n};\n\nconst channelId = env.get(\"THINGSPEAK_CHANNEL_ID\");\nconst readKey = env.get(\"THINGSPEAK_READ_API_KEY\");\n\nif (!channelId || !readKey) {\n    node.error(\"Missing ThingSpeak channel ID or Read API Key\");\n    return null;\n}\n\nconst DAY_MS = 24 * 60 * 60 * 1000;\n\nlet end = Date.now();\nlet start;\n\n// Determine the requested time range.\nswitch (filters.range) {\n    case \"24h\":\n        start = end - DAY_MS;\n        break;\n\n    case \"7d\":\n        start = end - 7 * DAY_MS;\n        break;\n\n    case \"custom\":\n        if (!filters.startDate || !filters.endDate) {\n            node.warn(\"Please select both start and end dates\");\n            return null;\n        }\n\n        start = Date.parse(\n            filters.startDate + \"T00:00:00+07:00\"\n        );\n\n        end = Date.parse(\n            filters.endDate + \"T23:59:59+07:00\"\n        );\n        break;\n\n    default:\n        node.warn(\"Invalid history range\");\n        return null;\n}\n\nif (\n    !Number.isFinite(start) ||\n    !Number.isFinite(end) ||\n    start > end\n) {\n    node.warn(\"Invalid date range\");\n    return null;\n}\n\n// Format timestamps as UTC for ThingSpeak.\nfunction formatUTC(timestamp) {\n    return new Date(timestamp)\n        .toISOString()\n        .slice(0, 19)\n        .replace(\"T\", \" \");\n}\n\nlet query =\n    \"api_key=\" + encodeURIComponent(readKey) +\n    \"&start=\" + encodeURIComponent(formatUTC(start)) +\n    \"&end=\" + encodeURIComponent(formatUTC(end)) +\n    \"&timezone=Etc%2FUTC\";\n\n// Reduce the number of points for long date ranges.\nconst durationMinutes = (end - start) / 60000;\n\nif (durationMinutes > MAX_CHART_POINTS) {\n    const intervals = [10, 15, 20, 30, 60, 240, 720, 1440];\n\n    const timescale = intervals.find(\n        minutes => Math.ceil(durationMinutes / minutes) <= MAX_CHART_POINTS\n    );\n\n    if (timescale === undefined) {\n        node.warn(\"Please select a shorter date range\");\n        return null;\n    }\n\n    query += \"&timescale=\" + timescale;\n}\n\n// Prepare the GET request.\nmsg.url =\n    \"https://api.thingspeak.com/channels/\" +\n    encodeURIComponent(channelId) +\n    \"/fields/1.json?\" +\n    query;\n\ndelete msg.payload;\n\nreturn msg;",
+        "name": "Build URL ",
+        "func": "\nconst filters = flow.get(\"userFilters\") || {\n    range: \"24h\"\n};\n\nconst channelId = env.get(\"THINGSPEAK_CHANNEL_ID\");\nconst readKey = env.get(\"THINGSPEAK_READ_API_KEY\");\n\nif (!channelId || !readKey) {\n    node.error(\"Missing ThingSpeak channel ID or Read API Key\");\n    return null;\n}\n\nconst DAY_MS = 24 * 60 * 60 * 1000;\n\nlet end = Date.now();\nlet start;\n\n// Determine the requested time range.\nswitch (filters.range) {\n    case \"24h\":\n        start = end - DAY_MS;\n        break;\n\n    case \"7d\":\n        start = end - 7 * DAY_MS;\n        break;\n\n    case \"custom\":\n        if (!filters.startDate || !filters.endDate) {\n            node.warn(\"Please select both start and end dates\");\n            return null;\n        }\n\n        start = Date.parse(\n            filters.startDate + \"T00:00:00+07:00\"\n        );\n\n        end = Date.parse(\n            filters.endDate + \"T23:59:59+07:00\"\n        );\n        break;\n\n    default:\n        node.warn(\"Invalid history range\");\n        return null;\n}\n\nif (\n    !Number.isFinite(start) ||\n    !Number.isFinite(end) ||\n    start > end\n) {\n    node.warn(\"Invalid date range\");\n    return null;\n}\n\n// Format timestamps as UTC for ThingSpeak.\nfunction formatUTC(timestamp) {\n    return new Date(timestamp)\n        .toISOString()\n        .slice(0, 19)\n        .replace(\"T\", \" \");\n}\n\nlet query =\n    \"api_key=\" + encodeURIComponent(readKey) +\n    \"&start=\" + encodeURIComponent(formatUTC(start)) +\n    \"&end=\" + encodeURIComponent(formatUTC(end)) +\n    \"&timezone=Etc%2FUTC\";\n\n\n// Prepare the GET request.\nmsg.url =\n    \"https://api.thingspeak.com/channels/\" +\n    encodeURIComponent(channelId) +\n    \"/fields/1.json?\" +\n    query;\n\ndelete msg.payload;\nmsg.durationMinutes = (end - start) / 60000;\nreturn msg;",
         "outputs": 1,
         "timeout": 0,
         "noerr": 0,
         "initialize": "",
         "finalize": "",
         "libs": [],
-        "x": 280,
+        "x": 260,
         "y": 920,
         "wires": [
             [
-                "8af6e2e40f2c19b3"
+                "ad43b862178e6a7f"
             ]
         ]
     },
@@ -1480,8 +1481,8 @@
         "initialize": "",
         "finalize": "",
         "libs": [],
-        "x": 530,
-        "y": 960,
+        "x": 630,
+        "y": 980,
         "wires": [
             [
                 "c08c18459524ca48"
@@ -1505,7 +1506,7 @@
         "authType": "",
         "senderr": false,
         "headers": [],
-        "x": 470,
+        "x": 510,
         "y": 900,
         "wires": [
             [
@@ -1636,6 +1637,27 @@
         "wires": [
             [
                 "74f2ba259c2e948b"
+            ]
+        ]
+    },
+    {
+        "id": "ad43b862178e6a7f",
+        "type": "function",
+        "z": "68271b941d8c6e9c",
+        "g": "039d0dea158d1ca6",
+        "name": "Reduce points",
+        "func": "\nconst MAX_CHART_POINTS = 7500;\nconst durationMinutes = msg.durationMinutes;\n\nif (!Number.isFinite(durationMinutes) || durationMinutes < 0) {\n    node.warn(\"Invalid history duration\");\n    return null;\n}\n\n// Keep the original URL for short ranges.\nif (durationMinutes <= MAX_CHART_POINTS) {\n    return msg;\n}\n\n// Select a supported sampling interval.\nconst intervals = [10, 15, 20, 30, 60, 240, 720, 1440];\n\nconst timescale = intervals.find(\n    minutes =>\n        Math.ceil(durationMinutes / minutes) <= MAX_CHART_POINTS\n);\n\nif (timescale === undefined) {\n    node.warn(\"Please select a shorter date range\");\n    return null;\n}\n\nmsg.url += \"&timescale=\" + timescale;\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 400,
+        "y": 980,
+        "wires": [
+            [
+                "8af6e2e40f2c19b3"
             ]
         ]
     }
