@@ -28,9 +28,7 @@ namespace Buzzer
 
     void loop()
     {
-        if (
-            isActive &&
-            millis() - startedAt >= Config::BUZZER_DURATION_MS
+        if (isActive && millis() - startedAt >= Config::BUZZER_DURATION_MS
         )
         {
             digitalWrite(Config::BUZZER_PIN, LOW);
