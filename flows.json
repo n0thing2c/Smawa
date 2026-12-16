@@ -326,7 +326,7 @@
         ],
         "tabs": [],
         "order": 4,
-        "className": "",
+        "className": "nc9-auth-page",
         "visible": "true",
         "disabled": "false"
     },
@@ -363,7 +363,7 @@
         ],
         "tabs": [],
         "order": 5,
-        "className": "",
+        "className": "nc9-auth-page",
         "visible": "true",
         "disabled": "false"
     },
@@ -423,7 +423,7 @@
         "width": 6,
         "height": 1,
         "order": 1,
-        "showTitle": true,
+        "showTitle": false,
         "className": "",
         "visible": "true",
         "disabled": "false",
@@ -439,7 +439,7 @@
         "width": 6,
         "height": 1,
         "order": 1,
-        "showTitle": true,
+        "showTitle": false,
         "className": "",
         "visible": "true",
         "disabled": "false",
@@ -920,7 +920,7 @@
         "name": "",
         "group": "9d29c23c70fb67a2",
         "label": "Đăng nhập",
-        "order": 2,
+        "order": 1,
         "width": 0,
         "height": 0,
         "options": [
@@ -967,15 +967,15 @@
         "z": "68271b941d8c6e9c",
         "group": "9d29c23c70fb67a2",
         "name": "",
-        "label": "Chưa có account? Đăng ký ",
-        "order": 1,
+        "label": "Chưa có tài khoản? Đăng ký",
+        "order": 2,
         "width": 0,
         "height": 0,
         "emulateClick": false,
         "tooltip": "",
         "color": "",
         "bgcolor": "",
-        "className": "",
+        "className": "nc9-auth-switch",
         "icon": "",
         "iconPosition": "left",
         "payload": "Sign-up",
@@ -1062,7 +1062,7 @@
         "z": "68271b941d8c6e9c",
         "group": "f684228572a7c878",
         "name": "",
-        "label": "Đã có account? Đăng nhập ",
+        "label": "Đã có tài khoản? Đăng nhập",
         "order": 2,
         "width": 0,
         "height": 0,
@@ -1070,7 +1070,7 @@
         "tooltip": "",
         "color": "",
         "bgcolor": "",
-        "className": "",
+        "className": "nc9-auth-switch",
         "icon": "",
         "iconPosition": "left",
         "payload": "Sign-in",
@@ -1990,6 +1990,30 @@
             [
                 "d9dc5fc36f7e9f9f"
             ]
+        ]
+    },
+    {
+        "id": "8df8bbd3374c26a1",
+        "type": "ui-template",
+        "z": "68271b941d8c6e9c",
+        "group": "",
+        "page": "",
+        "ui": "253e6d2f122b87fc",
+        "name": "NC9 - Bố cục tài khoản",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "head": "",
+        "format": ".nc9-auth-page.nrdb-layout--grid {\n    padding-block: clamp(24px, 5vw, 56px);\n}\n\n.nc9-auth-page > .nrdb-ui-group {\n    grid-column-start: 1;\n    grid-column-end: -1 !important;\n    justify-self: center;\n    width: 100%;\n    max-width: 440px;\n    min-width: 0;\n}\n\n.nc9-auth-page > .nrdb-ui-group > .v-card {\n    border-radius: 16px;\n    box-shadow: 0 6px 24px rgba(23, 45, 57, 0.08);\n}\n\n.nc9-auth-page .nrdb-layout-group--grid {\n    display: flex;\n    flex-direction: column;\n}\n\n.nc9-auth-page .nrdb-ui-form {\n    display: block !important;\n    overflow: visible;\n}\n\n.nc9-auth-page .nrdb-ui-form-label {\n    font-size: 1.375rem;\n    line-height: 1.3;\n    margin-bottom: 1.25rem;\n}\n\n.nc9-auth-page .nrdb-ui-form-actions {\n    margin-top: 0.75rem;\n}\n\n.nc9-auth-page button[data-action=\"form-submit\"] {\n    width: 100%;\n    margin-inline: 0;\n    border-radius: 8px;\n}\n\n.nc9-auth-page button[data-action=\"form-submit\"]:enabled {\n    background-color: #00756a;\n    color: #fff;\n}\n\n.nc9-auth-page .nc9-auth-switch {\n    border-top: 1px solid #d8e0e8;\n    padding-top: 4px;\n}\n\n.nc9-auth-page .nc9-auth-switch button.v-btn {\n    color: #00695f;\n    background-color: transparent;\n    box-shadow: none;\n    font-weight: 500;\n    letter-spacing: normal;\n    white-space: normal;\n}\n\n.nc9-auth-page .nc9-auth-switch .v-btn__content {\n    white-space: normal;\n    text-align: center;\n}\n\n.nc9-auth-page .nc9-auth-switch button.v-btn:focus-visible {\n    outline: 2px solid #00756a;\n    outline-offset: -2px;\n}",
+        "storeOutMessages": false,
+        "passthru": false,
+        "resendOnRefresh": false,
+        "templateScope": "site:style",
+        "className": "",
+        "x": 440,
+        "y": 2180,
+        "wires": [
+            []
         ]
     }
 ]
