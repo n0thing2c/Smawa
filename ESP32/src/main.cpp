@@ -54,7 +54,7 @@ void loop()
 
   static unsigned long lastPublish = 0;
   unsigned long now = millis();
-  if (now - lastPublish < 5000)
+  if (now - lastPublish < 2000)
   {
     return;
   }
