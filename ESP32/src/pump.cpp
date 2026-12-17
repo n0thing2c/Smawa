@@ -14,8 +14,9 @@ namespace Pump
         {
             return;
         }
-
-        const int onLevel = Config::PUMP_ACTIVE_LOW ? LOW : HIGH;
+        // Nếu relay kích thấp thì bật bằng LOW. Với false đang dùng, bật bằng HIGH.
+        const int onLevel = Config::PUMP_ACTIVE_LOW ? LOW : HIGH; 
+        // Chọn mức tắt ngược với mức bật. Hiện tại tắt bằng LOW.
         const int offLevel = Config::PUMP_ACTIVE_LOW ? HIGH : LOW;
 
         digitalWrite(Config::PUMP_PIN, running ? onLevel : offLevel);

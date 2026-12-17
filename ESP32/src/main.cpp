@@ -8,24 +8,26 @@
 #include "soil-moisture.h"
 #include "pump.h"
 
+// Hàm nhận bản tin MQTT. topic là tên kênh, payload trỏ tới dãy byte, length là số byte.
 void onMqttMessage(char *topic, byte *payload, unsigned int length)
 {
   if (String(topic) != Config::BUZZER_TOPIC)
   {
     return;
   }
-
+  // Tạo chuỗi rỗng để ghép nội dung lệnh.
   String command;
 
   for (unsigned int i = 0; i < length; i++)
   {
     command += static_cast<char>(payload[i]);
   }
-
+  // Bỏ khoảng trắng ở hai đầu lệnh, gồm cả dấu xuống dòng.
   command.trim();
 
   if (command == "BUZZER_ON")
   {
+    // Bật còi và ghi lại mốc thời gian mới.
     Buzzer::start();
   }
 }
@@ -45,7 +47,9 @@ void setup()
 
 void loop()
 {
+  // Duy trì mạng, thử kết nối lại hoặc xử lý bản tin MQTT.
   Connectivity::loop();
+  // Mỗi lượt đều xét thời gian tắt còi trước khi xét lịch đọc cảm biến.
   Buzzer::loop();
 
   static unsigned long lastPublish = 0;

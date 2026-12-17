@@ -5,15 +5,15 @@
 
 namespace Buzzer
 {
-    bool isActive = false;
+    bool isActive = false; // Cờ ghi nhớ còi có đang được yêu cầu kêu hay không.
     unsigned long startedAt = 0;
 
     void begin()
     {
         pinMode(Config::BUZZER_PIN, OUTPUT);
-        digitalWrite(Config::BUZZER_PIN, LOW);
+        digitalWrite(Config::BUZZER_PIN, LOW); // Xuất LOW để tắt còi lúc khởi động.
 
-        isActive = false;
+        isActive = false;  // Đánh dấu phần mềm đang ở trạng thái tắt.
     }
 
     void start()
@@ -28,8 +28,7 @@ namespace Buzzer
 
     void loop()
     {
-        if (isActive && millis() - startedAt >= Config::BUZZER_DURATION_MS
-        )
+        if (isActive && millis() - startedAt >= Config::BUZZER_DURATION_MS)
         {
             digitalWrite(Config::BUZZER_PIN, LOW);
 
