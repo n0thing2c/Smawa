@@ -70,6 +70,8 @@ namespace Connectivity
                 if (connected)
                 {
                     Serial.println("MQTT connected");
+                    mqttClient.subscribe(Config::BUZZER_TOPIC);
+
                 }
                 else
                 {
@@ -90,5 +92,14 @@ namespace Connectivity
     {
         bool isPublished = mqttClient.publish(topic, payload, retained);
         return isPublished;
+    }
+
+
+    // Hàm cho phép main cung cấp một hàm nhận tin.
+    void setMessageCallback(
+        void (*callback)(char *, byte *, unsigned int)) // callback là con trỏ hàm trả void, nhận tên topic, dãy byte và độ dài.
+    {
+        // Giao con trỏ đó cho thư viện để dùng về sau.
+        mqttClient.setCallback(callback); // Giao con trỏ đó cho thư viện để dùng về sau.
     }
 }
